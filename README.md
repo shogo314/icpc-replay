@@ -91,16 +91,11 @@ Cloudflareのダッシュボードから **Workers & Pages → Create applicatio
 
 接続後は `main` ブランチへのプッシュで自動デプロイされます。設定方法は[Cloudflare公式ガイド](https://developers.cloudflare.com/pages/framework-guides/nextjs/deploy-a-static-nextjs-site/)を参照してください。
 
-### Seoul大会の順位表データを更新する
+### 順位表データを更新する
 
-`~/icpc_standings` の `sources/2026-2027/asia-pacific/2026_seoul/scoreboard.html` に、埋め込みJSONを含む公式順位表HTML（旧形式はブラウザで描画後に保存したHTML）を置いた後、このリポジトリで以下を実行します。
+[icpc_standingsの手順](https://github.com/shogo314/icpc_standings#readme)に沿ってJSONを生成し、`json/standings_<大会ID>.json` をこのリポジトリの `public/json/` にコピーします。
 
-```bash
-python3 tools/import_seoul.py --year 2026
-npm run build
-```
-
-`icpc_standings/seoul.py` でHTMLを変換し、順位表JSONのコピーと大会選択欄への登録を行います。新規登録時は `--date YYYY-MM-DD` で競技日を指定できます。別の場所にデータ管理リポジトリがある場合は `--source PATH` を指定します。変換にはPythonとBeautifulSoup4が必要です。開催中・凍結中の順位表は最終結果とは限らないため、公開前に保存時点を確認してください。
+新しい大会は `app/standings_data.tsx` でJSONをインポートし、`contest_data` に大会名・シーズン・地域・開催日を、`json_data` に大会IDとJSONの対応を追加します。更新後は `npm run build` で確認します。
 
 ## 今後の展望 (Roadmap) / コントリビューション
 

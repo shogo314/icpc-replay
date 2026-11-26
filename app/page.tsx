@@ -1,40 +1,43 @@
 "use client";
 "use strict";
 
-import { useState, useEffect } from "react";
-import { contest_data, json_data } from "./standings_data";
+import { useMemo, useState } from "react";
+import { contest_data, contestGroups, json_data } from "./standings_data";
 import Header from "./header";
 import Footer from "./footer";
 import Link from "next/link";
 import Select from "react-select";
 
 function Main() {
-  const [selectedContest, setSelectedContest] = useState(contest_data[0].id);
-  const [teamOptions, setTeamOptions] = useState<{ value: string; label: string }[]>([]);
-  const [selectedTeams, setSelectedTeams] = useState<string[]>([]); // 空配列が初期値
+  const [selectedContest, setSelectedContest] = useState(contest_data[0]);
+  const [selectedTeams, setSelectedTeams] = useState<string[]>([]);
+  const group = contestGroups.find(({ slug }) => slug === selectedContest.region)!;
+  const seasons = [...new Set(group.contests.map(({ season }) => season))];
 
-  useEffect(() => {
-    const contestData = json_data[selectedContest];
-    if (contestData) {
-      const teams = contestData.StandingsData
-        .map((team) => team.TeamName)
-        .sort()
-        .map((name) => ({ value: name, label: name }));
-      setTeamOptions(teams);
-    }
-  }, [selectedContest]);
+  const teamOptions = useMemo(() => (
+    json_data[selectedContest.id].StandingsData
+      .map((team) => team.TeamName)
+      .sort()
+      .map((name) => ({ value: name, label: name }))
+  ), [selectedContest.id]);
 
-  const handleContestChange = (e: React.ChangeEvent<HTMLSelectElement>) => {
-    setSelectedContest(e.target.value);
+  const changeContest = (contest: (typeof contest_data)[number]) => {
+    setSelectedContest(contest);
+    setSelectedTeams([]);
   };
 
-  const handleTeamChange = (selected: any) => {
-    const values = selected ? selected.map((opt: any) => opt.value) : [];
-    setSelectedTeams(values);
+  const handleRegionChange = (e: React.ChangeEvent<HTMLSelectElement>) => {
+    const nextGroup = contestGroups.find(({ slug }) => slug === e.target.value);
+    if (nextGroup) changeContest(nextGroup.contests[0]);
+  };
+
+  const handleContestChange = (e: React.ChangeEvent<HTMLSelectElement>) => {
+    const contest = group.contests.find(({ id }) => id === e.target.value);
+    if (contest) changeContest(contest);
   };
 
   const handleButtonClick = () => {
-    const encodedContest = encodeURIComponent(selectedContest);
+    const encodedContest = encodeURIComponent(selectedContest.id);
     const teamParams = selectedTeams
       .map((team) => `team=${encodeURIComponent(team)}`)
       .join("&");
@@ -46,17 +49,34 @@ function Main() {
       <h1 className="text-3xl font-bold text-gray-800 mb-6">ICPC Replay</h1>
       <div className="space-y-6">
         <div>
-          <label className="block text-sm font-medium text-gray-700 mb-1">
+          <label htmlFor="contest-region" className="block text-sm font-medium text-gray-700 mb-1">
+            Select region
+          </label>
+          <select
+            id="contest-region"
+            value={group.slug}
+            onChange={handleRegionChange}
+            className="w-full px-3 py-2 border rounded-md shadow-sm focus:outline-none focus:ring focus:ring-blue-200"
+          >
+            {contestGroups.map(({ slug, name }) => (
+              <option key={slug} value={slug}>{name}</option>
+            ))}
+          </select>
+        </div>
+
+        <div>
+          <label htmlFor="contest" className="block text-sm font-medium text-gray-700 mb-1">
             Select contest
           </label>
           <select
-            value={selectedContest}
+            id="contest"
+            value={selectedContest.id}
             onChange={handleContestChange}
             className="w-full px-3 py-2 border rounded-md shadow-sm focus:outline-none focus:ring focus:ring-blue-200"
           >
-            {[...new Set(contest_data.map((c) => c.season))].map((season) => (
+            {seasons.map((season) => (
               <optgroup key={season} label={`${season}シーズン`}>
-                {contest_data
+                {group.contests
                   .filter((c) => c.season === season)
                   .map((contest) => (
                     <option key={contest.id} value={contest.id}>
@@ -69,15 +89,17 @@ function Main() {
         </div>
 
         <div>
-          <label className="block text-sm font-medium text-gray-700 mb-1">
+          <label htmlFor="contest-teams" className="block text-sm font-medium text-gray-700 mb-1">
             Select team(s)
           </label>
           <Select
+            key={selectedContest.id}
             isMulti
             instanceId="team-select"
+            inputId="contest-teams"
             options={teamOptions}
             value={teamOptions.filter((opt) => selectedTeams.includes(opt.value))}
-            onChange={handleTeamChange}
+            onChange={(selected) => setSelectedTeams(selected.map(({ value }) => value))}
             className="text-left"
             classNamePrefix="react-select"
             placeholder="Search and select teams..."

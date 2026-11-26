@@ -6,7 +6,7 @@
 
 ICPCの日本国内予選やアジアの地域大会などで、各チームの順位が競技中にどう変わったかをグラフでたどれます。[AtCoder Replay](https://atcoder-replay.kakira.dev/) に着想を得て作成しました。
 
-シーズン別の一覧から大会を選び、比較したいチームを選んで「Show chart」を押します。グラフ上の点にカーソルを合わせると、その時点の順位と、その時刻に解いた問題を確認できます。各大会の元データは[順位表JSON一覧](https://icpc-replay.pages.dev/json)から閲覧できます。
+地域を選ぶと、シーズン別の大会が新しい順に並びます。大会と比較したいチームを選んで「Show chart」を押すと、順位の推移を表示します。グラフ上の点にカーソルを合わせると、その時点の順位と、その時刻に解いた問題を確認できます。各大会の元データは[順位表JSON一覧](https://icpc-replay.pages.dev/json)から閲覧できます。
 
 ## 今シーズンの大会日程（2026–2027）
 
@@ -93,14 +93,14 @@ Cloudflareのダッシュボードから **Workers & Pages → Create applicatio
 
 ### Seoul大会の順位表データを更新する
 
-`~/icpc_standings` で、ブラウザに描画された順位表を `html/2026 ICPC Asia Seoul Regional.html` に保存した後、このリポジトリで以下を実行します。
+`~/icpc_standings` の `sources/2026-2027/asia-pacific/2026_seoul/scoreboard.html` に、埋め込みJSONを含む公式順位表HTML（旧形式はブラウザで描画後に保存したHTML）を置いた後、このリポジトリで以下を実行します。
 
 ```bash
 python3 tools/import_seoul.py --year 2026
 npm run build
 ```
 
-`icpc_standings/seoul.py` でHTMLを変換し、順位表JSONのコピーと大会選択欄への登録を行います。別の場所にデータ管理リポジトリがある場合は `--source PATH` を指定します。変換にはPythonとBeautifulSoup4が必要です。開催中・凍結中の順位表は最終結果とは限らないため、公開前に保存時点を確認してください。
+`icpc_standings/seoul.py` でHTMLを変換し、順位表JSONのコピーと大会選択欄への登録を行います。新規登録時は `--date YYYY-MM-DD` で競技日を指定できます。別の場所にデータ管理リポジトリがある場合は `--source PATH` を指定します。変換にはPythonとBeautifulSoup4が必要です。開催中・凍結中の順位表は最終結果とは限らないため、公開前に保存時点を確認してください。
 
 ## 今後の展望 (Roadmap) / コントリビューション
 

@@ -3,12 +3,17 @@ import Link from "next/link";
 export default function Header() {
   return (
     <header className="bg-white border-b shadow-sm">
-      <div className="max-w-4xl mx-auto px-4 py-4 flex items-center justify-between">
-        <h1 className="text-2xl font-bold text-gray-800">
+      <div className="max-w-4xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+        <p className="text-2xl font-bold text-gray-800">
           <Link href="/" className="hover:text-blue-600 transition-colors">
             ICPC Replay
           </Link>
-        </h1>
+        </p>
+        <nav aria-label="サイト内ナビゲーション">
+          <Link href="/regions" className="text-sm font-medium">
+            大会ガイド
+          </Link>
+        </nav>
       </div>
     </header>
   );

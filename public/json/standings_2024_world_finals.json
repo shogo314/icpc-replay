@@ -77,7 +77,8 @@
                     "Score": 1,
                     "Penalty": 0
                 }
-            }
+            },
+            "TeamName": "Peking University"
         },
         {
             "Rank": 2,
@@ -137,7 +138,8 @@
                     "Score": 1,
                     "Penalty": 2
                 }
-            }
+            },
+            "TeamName": "Moscow Institute of Physics and Technology"
         },
         {
             "Rank": 3,
@@ -202,7 +204,8 @@
                     "Score": 1,
                     "Penalty": 3
                 }
-            }
+            },
+            "TeamName": "Tsinghua University"
         },
         {
             "Rank": 4,
@@ -262,7 +265,8 @@
                     "Score": 1,
                     "Penalty": 4
                 }
-            }
+            },
+            "TeamName": "Tokyo Institute of Technology"
         },
         {
             "Rank": 5,
@@ -322,7 +326,8 @@
                     "Score": 1,
                     "Penalty": 2
                 }
-            }
+            },
+            "TeamName": "KAIST"
         },
         {
             "Rank": 6,
@@ -377,7 +382,8 @@
                     "Score": 1,
                     "Penalty": 1
                 }
-            }
+            },
+            "TeamName": "National University of Singapore"
         },
         {
             "Rank": 7,
@@ -432,7 +438,8 @@
                     "Score": 1,
                     "Penalty": 0
                 }
-            }
+            },
+            "TeamName": "Beijing Jiaotong University"
         },
         {
             "Rank": 8,
@@ -487,7 +494,8 @@
                     "Score": 1,
                     "Penalty": 0
                 }
-            }
+            },
+            "TeamName": "The University of Tokyo"
         },
         {
             "Rank": 9,
@@ -542,7 +550,8 @@
                     "Score": 1,
                     "Penalty": 2
                 }
-            }
+            },
+            "TeamName": "Seoul National University"
         },
         {
             "Rank": 10,
@@ -592,7 +601,8 @@
                     "Score": 1,
                     "Penalty": 0
                 }
-            }
+            },
+            "TeamName": "Zhejiang University"
         },
         {
             "Rank": 11,
@@ -652,7 +662,8 @@
                     "Score": 1,
                     "Penalty": 1
                 }
-            }
+            },
+            "TeamName": "Massachusetts Institute of Technology"
         },
         {
             "Rank": 12,
@@ -702,7 +713,8 @@
                     "Score": 0,
                     "Penalty": 5
                 }
-            }
+            },
+            "TeamName": "Swarthmore College"
         },
         {
             "Rank": 13,
@@ -757,7 +769,8 @@
                     "Score": 0,
                     "Penalty": 3
                 }
-            }
+            },
+            "TeamName": "Kyoto University"
         },
         {
             "Rank": 14,
@@ -807,7 +820,8 @@
                     "Score": 0,
                     "Penalty": 3
                 }
-            }
+            },
+            "TeamName": "University of Science and Technology of China"
         },
         {
             "Rank": 15,
@@ -857,7 +871,8 @@
                     "Score": 1,
                     "Penalty": 1
                 }
-            }
+            },
+            "TeamName": "University of Zagreb"
         },
         {
             "Rank": 16,
@@ -912,7 +927,8 @@
                     "Score": 0,
                     "Penalty": 1
                 }
-            }
+            },
+            "TeamName": "Jagiellonian University in Krakow"
         },
         {
             "Rank": 17,
@@ -957,7 +973,8 @@
                     "Score": 1,
                     "Penalty": 1
                 }
-            }
+            },
+            "TeamName": "Universidad de Buenos Aires - FCEN"
         },
         {
             "Rank": 18,
@@ -1007,7 +1024,8 @@
                     "Score": 0,
                     "Penalty": 2
                 }
-            }
+            },
+            "TeamName": "Karlsruhe Institute of Technology"
         },
         {
             "Rank": 19,
@@ -1057,7 +1075,8 @@
                     "Score": 0,
                     "Penalty": 2
                 }
-            }
+            },
+            "TeamName": "ETH Zürich"
         },
         {
             "Rank": 20,
@@ -1107,7 +1126,8 @@
                     "Score": 0,
                     "Penalty": 2
                 }
-            }
+            },
+            "TeamName": "University of Oxford"
         },
         {
             "Rank": 21,
@@ -1152,7 +1172,8 @@
                     "Score": 1,
                     "Penalty": 1
                 }
-            }
+            },
+            "TeamName": "Harvard University"
         },
         {
             "Rank": 22,
@@ -1207,7 +1228,8 @@
                     "Score": 0,
                     "Penalty": 4
                 }
-            }
+            },
+            "TeamName": "St. Petersburg State University"
         },
         {
             "Rank": 23,
@@ -1252,7 +1274,8 @@
                     "Score": 1,
                     "Penalty": 6
                 }
-            }
+            },
+            "TeamName": "Sharif University of Technology"
         },
         {
             "Rank": 24,
@@ -1297,7 +1320,8 @@
                     "Score": 1,
                     "Penalty": 2
                 }
-            }
+            },
+            "TeamName": "Eötvös Loránd University"
         },
         {
             "Rank": 25,
@@ -1342,7 +1366,8 @@
                     "Score": 0,
                     "Penalty": 2
                 }
-            }
+            },
+            "TeamName": "UNSW Sydney"
         },
         {
             "Rank": 26,
@@ -1392,7 +1417,8 @@
                     "Score": 0,
                     "Penalty": 6
                 }
-            }
+            },
+            "TeamName": "Taras Shevchenko National University of Kyiv"
         },
         {
             "Rank": 27,
@@ -1442,7 +1468,8 @@
                     "Score": 0,
                     "Penalty": 3
                 }
-            }
+            },
+            "TeamName": "International IT University"
         },
         {
             "Rank": 28,
@@ -1487,7 +1514,8 @@
                     "Score": 0,
                     "Penalty": 8
                 }
-            }
+            },
+            "TeamName": "Lviv National University"
         },
         {
             "Rank": 29,
@@ -1537,7 +1565,8 @@
                     "Score": 0,
                     "Penalty": 6
                 }
-            }
+            },
+            "TeamName": "National Research University Higher School of Economics"
         },
         {
             "Rank": 30,
@@ -1587,7 +1616,8 @@
                     "Score": 0,
                     "Penalty": 1
                 }
-            }
+            },
+            "TeamName": "University of Waterloo"
         },
         {
             "Rank": 31,
@@ -1637,7 +1667,8 @@
                     "Score": 0,
                     "Penalty": 4
                 }
-            }
+            },
+            "TeamName": "The Chinese University of Hong Kong"
         },
         {
             "Rank": 32,
@@ -1682,7 +1713,8 @@
                     "Score": 1,
                     "Penalty": 6
                 }
-            }
+            },
+            "TeamName": "Soongsil University"
         },
         {
             "Rank": 33,
@@ -1727,7 +1759,8 @@
                     "Score": 0,
                     "Penalty": 5
                 }
-            }
+            },
+            "TeamName": "Applied Science Private University"
         },
         {
             "Rank": 34,
@@ -1777,7 +1810,8 @@
                     "Score": 0,
                     "Penalty": 5
                 }
-            }
+            },
+            "TeamName": "Nanjing University of Posts and Telecommunications"
         },
         {
             "Rank": 35,
@@ -1822,7 +1856,8 @@
                     "Score": 0,
                     "Penalty": 1
                 }
-            }
+            },
+            "TeamName": "University of Cambridge"
         },
         {
             "Rank": 36,
@@ -1872,7 +1907,8 @@
                     "Score": 0,
                     "Penalty": 2
                 }
-            }
+            },
+            "TeamName": "St. Petersburg ITMO University"
         },
         {
             "Rank": 37,
@@ -1917,7 +1953,8 @@
                     "Score": 0,
                     "Penalty": 3
                 }
-            }
+            },
+            "TeamName": "University of Wroclaw"
         },
         {
             "Rank": 38,
@@ -1977,7 +2014,8 @@
                     "Score": 0,
                     "Penalty": 1
                 }
-            }
+            },
+            "TeamName": "Universidade de São Paulo"
         },
         {
             "Rank": 39,
@@ -2022,7 +2060,8 @@
                     "Score": 0,
                     "Penalty": 1
                 }
-            }
+            },
+            "TeamName": "École Normale Supérieure de Paris"
         },
         {
             "Rank": 40,
@@ -2067,7 +2106,8 @@
                     "Score": 0,
                     "Penalty": 2
                 }
-            }
+            },
+            "TeamName": "The Chinese University of Hong Kong, Shenzhen"
         },
         {
             "Rank": 41,
@@ -2112,7 +2152,8 @@
                     "Score": 0,
                     "Penalty": 3
                 }
-            }
+            },
+            "TeamName": "Nanjing University"
         },
         {
             "Rank": 42,
@@ -2157,7 +2198,8 @@
                     "Score": 0,
                     "Penalty": 8
                 }
-            }
+            },
+            "TeamName": "National Taiwan University"
         },
         {
             "Rank": 43,
@@ -2202,7 +2244,8 @@
                     "Score": 1,
                     "Penalty": 0
                 }
-            }
+            },
+            "TeamName": "Moscow Aviation Institute"
         },
         {
             "Rank": 44,
@@ -2247,7 +2290,8 @@
                     "Score": 0,
                     "Penalty": 8
                 }
-            }
+            },
+            "TeamName": "Shanghai Jiao Tong University"
         },
         {
             "Rank": 45,
@@ -2292,7 +2336,8 @@
                     "Score": 1,
                     "Penalty": 2
                 }
-            }
+            },
+            "TeamName": "Novosibirsk State University"
         },
         {
             "Rank": 46,
@@ -2337,7 +2382,8 @@
                     "Score": 0,
                     "Penalty": 8
                 }
-            }
+            },
+            "TeamName": "Stanford University"
         },
         {
             "Rank": 47,
@@ -2382,7 +2428,8 @@
                     "Score": 1,
                     "Penalty": 0
                 }
-            }
+            },
+            "TeamName": "Northeastern University (China)"
         },
         {
             "Rank": 48,
@@ -2422,7 +2469,8 @@
                     "Score": 1,
                     "Penalty": 6
                 }
-            }
+            },
+            "TeamName": "Harbin Institute of Technology"
         },
         {
             "Rank": 49,
@@ -2462,7 +2510,8 @@
                     "Score": 1,
                     "Penalty": 3
                 }
-            }
+            },
+            "TeamName": "University of Engineering and Technology - VNU"
         },
         {
             "Rank": 50,
@@ -2502,7 +2551,8 @@
                     "Score": 1,
                     "Penalty": 4
                 }
-            }
+            },
+            "TeamName": "National University of Defense Technology"
         },
         {
             "Rank": 51,
@@ -2542,7 +2592,8 @@
                     "Score": 1,
                     "Penalty": 0
                 }
-            }
+            },
+            "TeamName": "The University of British Columbia"
         },
         {
             "Rank": 52,
@@ -2582,7 +2633,8 @@
                     "Score": 1,
                     "Penalty": 0
                 }
-            }
+            },
+            "TeamName": "Nazarbayev University"
         },
         {
             "Rank": 53,
@@ -2622,7 +2674,8 @@
                     "Score": 1,
                     "Penalty": 0
                 }
-            }
+            },
+            "TeamName": "University of California, Berkeley"
         },
         {
             "Rank": 54,
@@ -2667,7 +2720,8 @@
                     "Score": 0,
                     "Penalty": 8
                 }
-            }
+            },
+            "TeamName": "University of Warsaw"
         },
         {
             "Rank": 55,
@@ -2707,7 +2761,8 @@
                     "Score": 1,
                     "Penalty": 0
                 }
-            }
+            },
+            "TeamName": "Kazakh-British Technical University"
         },
         {
             "Rank": 56,
@@ -2747,7 +2802,8 @@
                     "Score": 1,
                     "Penalty": 0
                 }
-            }
+            },
+            "TeamName": "University of Dhaka"
         },
         {
             "Rank": 57,
@@ -2787,7 +2843,8 @@
                     "Score": 1,
                     "Penalty": 1
                 }
-            }
+            },
+            "TeamName": "University of Washington"
         },
         {
             "Rank": 58,
@@ -2832,7 +2889,8 @@
                     "Score": 0,
                     "Penalty": 4
                 }
-            }
+            },
+            "TeamName": "University of California San Diego"
         },
         {
             "Rank": 59,
@@ -2872,7 +2930,8 @@
                     "Score": 1,
                     "Penalty": 2
                 }
-            }
+            },
+            "TeamName": "Indian Institute of Technology - Kharagpur"
         },
         {
             "Rank": 60,
@@ -2912,7 +2971,8 @@
                     "Score": 1,
                     "Penalty": 1
                 }
-            }
+            },
+            "TeamName": "Cairo University - Faculty of Computers and Artificial Intelligence"
         },
         {
             "Rank": 61,
@@ -2957,7 +3017,8 @@
                     "Score": 0,
                     "Penalty": 4
                 }
-            }
+            },
+            "TeamName": "Universidade do Porto"
         },
         {
             "Rank": 62,
@@ -2997,7 +3058,8 @@
                     "Score": 1,
                     "Penalty": 0
                 }
-            }
+            },
+            "TeamName": "Columbia University"
         },
         {
             "Rank": 63,
@@ -3037,7 +3099,8 @@
                     "Score": 1,
                     "Penalty": 2
                 }
-            }
+            },
+            "TeamName": "Indian Institute of Technology - Delhi"
         },
         {
             "Rank": 64,
@@ -3082,7 +3145,8 @@
                     "Score": 0,
                     "Penalty": 1
                 }
-            }
+            },
+            "TeamName": "Wuhan University of Technology"
         },
         {
             "Rank": 65,
@@ -3122,7 +3186,8 @@
                     "Score": 1,
                     "Penalty": 1
                 }
-            }
+            },
+            "TeamName": "University of Science, VNU-HCM"
         },
         {
             "Rank": 66,
@@ -3162,7 +3227,8 @@
                     "Score": 1,
                     "Penalty": 2
                 }
-            }
+            },
+            "TeamName": "Universidade Federal do Rio de Janeiro"
         },
         {
             "Rank": 67,
@@ -3207,7 +3273,8 @@
                     "Score": 0,
                     "Penalty": 1
                 }
-            }
+            },
+            "TeamName": "University of Electronic Science and Technology of China"
         },
         {
             "Rank": 68,
@@ -3247,7 +3314,8 @@
                     "Score": 0,
                     "Penalty": 9
                 }
-            }
+            },
+            "TeamName": "Pohang University of Science and Technology"
         },
         {
             "Rank": 69,
@@ -3292,7 +3360,8 @@
                     "Score": 1,
                     "Penalty": 4
                 }
-            }
+            },
+            "TeamName": "University of Illinois at Urbana-Champaign"
         },
         {
             "Rank": 70,
@@ -3327,7 +3396,8 @@
                     "Score": 1,
                     "Penalty": 6
                 }
-            }
+            },
+            "TeamName": "Shahjalal University of Science and Technology"
         },
         {
             "Rank": 71,
@@ -3367,7 +3437,8 @@
                     "Score": 1,
                     "Penalty": 1
                 }
-            }
+            },
+            "TeamName": "Universidade Estadual de Campinas"
         },
         {
             "Rank": 72,
@@ -3402,7 +3473,8 @@
                     "Score": 1,
                     "Penalty": 0
                 }
-            }
+            },
+            "TeamName": "Belarusian State University"
         },
         {
             "Rank": 73,
@@ -3442,7 +3514,8 @@
                     "Score": 1,
                     "Penalty": 5
                 }
-            }
+            },
+            "TeamName": "Universidade Federal de Minas Gerais"
         },
         {
             "Rank": 74,
@@ -3482,7 +3555,8 @@
                     "Score": 1,
                     "Penalty": 0
                 }
-            }
+            },
+            "TeamName": "University of Virginia"
         },
         {
             "Rank": 75,
@@ -3522,7 +3596,8 @@
                     "Score": 1,
                     "Penalty": 0
                 }
-            }
+            },
+            "TeamName": "IIT Bhubaneswar"
         },
         {
             "Rank": 76,
@@ -3557,7 +3632,8 @@
                     "Score": 1,
                     "Penalty": 1
                 }
-            }
+            },
+            "TeamName": "Yerevan State University"
         },
         {
             "Rank": 77,
@@ -3597,7 +3673,8 @@
                     "Score": 1,
                     "Penalty": 2
                 }
-            }
+            },
+            "TeamName": "Higher Institute for Applied Sciences and Technology"
         },
         {
             "Rank": 78,
@@ -3637,7 +3714,8 @@
                     "Score": 1,
                     "Penalty": 6
                 }
-            }
+            },
+            "TeamName": "Hunan University"
         },
         {
             "Rank": 79,
@@ -3677,7 +3755,8 @@
                     "Score": 1,
                     "Penalty": 2
                 }
-            }
+            },
+            "TeamName": "German University in Cairo"
         },
         {
             "Rank": 80,
@@ -3717,7 +3796,8 @@
                     "Score": 1,
                     "Penalty": 5
                 }
-            }
+            },
+            "TeamName": "Universidade Federal de Goiás"
         },
         {
             "Rank": 81,
@@ -3757,7 +3837,8 @@
                     "Score": 1,
                     "Penalty": 2
                 }
-            }
+            },
+            "TeamName": "Northwestern Polytechnical University"
         },
         {
             "Rank": 82,
@@ -3792,7 +3873,8 @@
                     "Score": 1,
                     "Penalty": 8
                 }
-            }
+            },
+            "TeamName": "Astana IT University"
         },
         {
             "Rank": 83,
@@ -3827,7 +3909,8 @@
                     "Score": 1,
                     "Penalty": 3
                 }
-            }
+            },
+            "TeamName": "Instituto Militar de Engenharia"
         },
         {
             "Rank": 84,
@@ -3867,7 +3950,8 @@
                     "Score": 1,
                     "Penalty": 8
                 }
-            }
+            },
+            "TeamName": "The Australian National University"
         },
         {
             "Rank": 85,
@@ -3907,7 +3991,8 @@
                     "Score": 1,
                     "Penalty": 3
                 }
-            }
+            },
+            "TeamName": "Universitat Politècnica de Catalunya"
         },
         {
             "Rank": 86,
@@ -3942,7 +4027,8 @@
                     "Score": 1,
                     "Penalty": 1
                 }
-            }
+            },
+            "TeamName": "Indian Institute of Technology - Madras"
         },
         {
             "Rank": 87,
@@ -3982,7 +4068,8 @@
                     "Score": 0,
                     "Penalty": 4
                 }
-            }
+            },
+            "TeamName": "University of California Irvine"
         },
         {
             "Rank": 88,
@@ -4022,7 +4109,8 @@
                     "Score": 1,
                     "Penalty": 0
                 }
-            }
+            },
+            "TeamName": "University of Rochester"
         },
         {
             "Rank": 89,
@@ -4067,7 +4155,8 @@
                     "Score": 0,
                     "Penalty": 2
                 }
-            }
+            },
+            "TeamName": "Kharkiv National University of Radio Electronics"
         },
         {
             "Rank": 90,
@@ -4102,7 +4191,8 @@
                     "Score": 1,
                     "Penalty": 3
                 }
-            }
+            },
+            "TeamName": "Pontificia Universidad Católica de Chile"
         },
         {
             "Rank": 91,
@@ -4152,7 +4242,8 @@
                     "Score": 0,
                     "Penalty": 5
                 }
-            }
+            },
+            "TeamName": "Universitas Indonesia"
         },
         {
             "Rank": 92,
@@ -4187,7 +4278,8 @@
                     "Score": 1,
                     "Penalty": 0
                 }
-            }
+            },
+            "TeamName": "St. Petersburg State University of Industrial Technologies and Design"
         },
         {
             "Rank": 93,
@@ -4217,7 +4309,8 @@
                     "Score": 1,
                     "Penalty": 0
                 }
-            }
+            },
+            "TeamName": "Arab Academy for Science, Technology and Maritime Transport - Cairo"
         },
         {
             "Rank": 94,
@@ -4247,7 +4340,8 @@
                     "Score": 1,
                     "Penalty": 3
                 }
-            }
+            },
+            "TeamName": "University of Michigan at Ann Arbor"
         },
         {
             "Rank": 95,
@@ -4282,7 +4376,8 @@
                     "Score": 1,
                     "Penalty": 0
                 }
-            }
+            },
+            "TeamName": "Universidad Nacional de Colombia - Bogotá"
         },
         {
             "Rank": 96,
@@ -4317,7 +4412,8 @@
                     "Score": 1,
                     "Penalty": 0
                 }
-            }
+            },
+            "TeamName": "Indian Institute of Technology - Bombay"
         },
         {
             "Rank": 97,
@@ -4352,7 +4448,8 @@
                     "Score": 1,
                     "Penalty": 2
                 }
-            }
+            },
+            "TeamName": "Nanyang Technological University"
         },
         {
             "Rank": 98,
@@ -4392,7 +4489,8 @@
                     "Score": 1,
                     "Penalty": 0
                 }
-            }
+            },
+            "TeamName": "Indian Institute of Technology - Kanpur"
         },
         {
             "Rank": 99,
@@ -4427,7 +4525,8 @@
                     "Score": 1,
                     "Penalty": 1
                 }
-            }
+            },
+            "TeamName": "Universidad de La Habana"
         },
         {
             "Rank": 100,
@@ -4462,7 +4561,8 @@
                     "Score": 1,
                     "Penalty": 0
                 }
-            }
+            },
+            "TeamName": "Universidad de Guanajuato - DCNE"
         },
         {
             "Rank": 101,
@@ -4497,7 +4597,8 @@
                     "Score": 1,
                     "Penalty": 9
                 }
-            }
+            },
+            "TeamName": "Hanoi University of Science and Technology"
         },
         {
             "Rank": 102,
@@ -4527,7 +4628,8 @@
                     "Score": 1,
                     "Penalty": 0
                 }
-            }
+            },
+            "TeamName": "Skolkovo Institute of Science and Technology"
         },
         {
             "Rank": 103,
@@ -4562,7 +4664,8 @@
                     "Score": 0,
                     "Penalty": 1
                 }
-            }
+            },
+            "TeamName": "Birzeit University"
         },
         {
             "Rank": 104,
@@ -4592,7 +4695,8 @@
                     "Score": 1,
                     "Penalty": 2
                 }
-            }
+            },
+            "TeamName": "University of Bergen"
         },
         {
             "Rank": 105,
@@ -4622,7 +4726,8 @@
                     "Score": 1,
                     "Penalty": 0
                 }
-            }
+            },
+            "TeamName": "Universidade do Estado de Santa Catarina"
         },
         {
             "Rank": 106,
@@ -4657,7 +4762,8 @@
                     "Score": 1,
                     "Penalty": 0
                 }
-            }
+            },
+            "TeamName": "Ulsan National Institute of Science and Technology"
         },
         {
             "Rank": 107,
@@ -4687,7 +4793,8 @@
                     "Score": 0,
                     "Penalty": 10
                 }
-            }
+            },
+            "TeamName": "Birla Institute of Technology and Science, Pilani Campus"
         },
         {
             "Rank": 108,
@@ -4722,7 +4829,8 @@
                     "Score": 0,
                     "Penalty": 5
                 }
-            }
+            },
+            "TeamName": "Indian Institute of Technology - Roorkee"
         },
         {
             "Rank": 109,
@@ -4762,7 +4870,8 @@
                     "Score": 0,
                     "Penalty": 2
                 }
-            }
+            },
+            "TeamName": "The University of Texas at Austin"
         },
         {
             "Rank": 110,
@@ -4797,7 +4906,8 @@
                     "Score": 0,
                     "Penalty": 12
                 }
-            }
+            },
+            "TeamName": "Osaka University"
         },
         {
             "Rank": 111,
@@ -4837,7 +4947,8 @@
                     "Score": 0,
                     "Penalty": 1
                 }
-            }
+            },
+            "TeamName": "I. Javakhishvili Tbilisi State University"
         },
         {
             "Rank": 112,
@@ -4877,7 +4988,8 @@
                     "Score": 0,
                     "Penalty": 4
                 }
-            }
+            },
+            "TeamName": "Ecole Polytechnique"
         },
         {
             "Rank": 113,
@@ -4907,7 +5019,8 @@
                     "Score": 0,
                     "Penalty": 1
                 }
-            }
+            },
+            "TeamName": "Universidad Nacional de Rosario"
         },
         {
             "Rank": 114,
@@ -4932,7 +5045,8 @@
                     "Score": 1,
                     "Penalty": 1
                 }
-            }
+            },
+            "TeamName": "Universidad Nacional de Ingeniería - FC"
         },
         {
             "Rank": 115,
@@ -4962,7 +5076,8 @@
                     "Score": 0,
                     "Penalty": 10
                 }
-            }
+            },
+            "TeamName": "Khulna University of Engineering & Technology"
         },
         {
             "Rank": 116,
@@ -4997,7 +5112,8 @@
                     "Score": 0,
                     "Penalty": 8
                 }
-            }
+            },
+            "TeamName": "Universidad Tecnológica Nacional - Facultad Regional Santa Fe"
         },
         {
             "Rank": 117,
@@ -5027,7 +5143,8 @@
                     "Score": 0,
                     "Penalty": 5
                 }
-            }
+            },
+            "TeamName": "Rutgers University"
         },
         {
             "Rank": 118,
@@ -5057,7 +5174,8 @@
                     "Score": 0,
                     "Penalty": 3
                 }
-            }
+            },
+            "TeamName": "Kutaisi International University"
         },
         {
             "Rank": 119,
@@ -5097,7 +5215,8 @@
                     "Score": 0,
                     "Penalty": 8
                 }
-            }
+            },
+            "TeamName": "Belarusian State University of Informatics and Radioelectronics"
         },
         {
             "Rank": 120,
@@ -5127,7 +5246,8 @@
                     "Score": 0,
                     "Penalty": 3
                 }
-            }
+            },
+            "TeamName": "The University of Jordan"
         },
         {
             "Rank": 121,
@@ -5157,7 +5277,8 @@
                     "Score": 0,
                     "Penalty": 1
                 }
-            }
+            },
+            "TeamName": "Syrian Virtual University"
         },
         {
             "Rank": 122,
@@ -5182,7 +5303,8 @@
                     "Score": 1,
                     "Penalty": 5
                 }
-            }
+            },
+            "TeamName": "Indian Institute of Technology - Varanasi"
         },
         {
             "Rank": 123,
@@ -5212,7 +5334,8 @@
                     "Score": 0,
                     "Penalty": 8
                 }
-            }
+            },
+            "TeamName": "Institut Superieur d'Informatique"
         },
         {
             "Rank": 124,
@@ -5242,7 +5365,8 @@
                     "Score": 0,
                     "Penalty": 4
                 }
-            }
+            },
+            "TeamName": "Saarland University"
         },
         {
             "Rank": 125,
@@ -5272,7 +5396,8 @@
                     "Score": 0,
                     "Penalty": 3
                 }
-            }
+            },
+            "TeamName": "Cornell University"
         },
         {
             "Rank": 126,
@@ -5307,7 +5432,8 @@
                     "Score": 0,
                     "Penalty": 3
                 }
-            }
+            },
+            "TeamName": "University of Tehran"
         },
         {
             "Rank": 127,
@@ -5332,7 +5458,8 @@
                     "Score": 1,
                     "Penalty": 4
                 }
-            }
+            },
+            "TeamName": "Ain Shams University - Faculty of Computer and Information Sciences"
         },
         {
             "Rank": 128,
@@ -5357,7 +5484,8 @@
                     "Score": 0,
                     "Penalty": 11
                 }
-            }
+            },
+            "TeamName": "Assiut University"
         },
         {
             "Rank": 129,
@@ -5382,7 +5510,8 @@
                     "Score": 0,
                     "Penalty": 12
                 }
-            }
+            },
+            "TeamName": "Indian Institute of Technology - Patna"
         },
         {
             "Rank": 130,
@@ -5402,7 +5531,8 @@
                     "Score": 1,
                     "Penalty": 0
                 }
-            }
+            },
+            "TeamName": "Instituto Tecnológico de Costa Rica campus Alajuela"
         },
         {
             "Rank": 131,
@@ -5432,7 +5562,8 @@
                     "Score": 0,
                     "Penalty": 6
                 }
-            }
+            },
+            "TeamName": "Indian Institute of Technology - Guwahati"
         },
         {
             "Rank": 132,
@@ -5457,7 +5588,8 @@
                     "Score": 1,
                     "Penalty": 3
                 }
-            }
+            },
+            "TeamName": "Princess Sumaya University for Technology"
         },
         {
             "Rank": 133,
@@ -5487,7 +5619,8 @@
                     "Score": 0,
                     "Penalty": 2
                 }
-            }
+            },
+            "TeamName": "Carnegie Mellon University in Qatar"
         },
         {
             "Rank": 134,
@@ -5522,7 +5655,8 @@
                     "Score": 0,
                     "Penalty": 4
                 }
-            }
+            },
+            "TeamName": "University of Maryland"
         },
         {
             "Rank": 135,
@@ -5547,7 +5681,8 @@
                     "Score": 1,
                     "Penalty": 8
                 }
-            }
+            },
+            "TeamName": "SDU University"
         },
         {
             "Rank": 136,
@@ -5572,7 +5707,8 @@
                     "Score": 0,
                     "Penalty": 7
                 }
-            }
+            },
+            "TeamName": "Ghulam Ishaq Khan Institute of Engineering Sciences and Technology"
         },
         {
             "Rank": 137,
@@ -5597,7 +5733,8 @@
                     "Score": 1,
                     "Penalty": 10
                 }
-            }
+            },
+            "TeamName": "Tishreen University"
         },
         {
             "Rank": 138,
@@ -5622,7 +5759,8 @@
                     "Score": 0,
                     "Penalty": 7
                 }
-            }
+            },
+            "TeamName": "Universidade de São Paulo - Campus de São Carlos"
         },
         {
             "Rank": 139,
@@ -5647,7 +5785,8 @@
                     "Score": 1,
                     "Penalty": 15
                 }
-            }
+            },
+            "TeamName": "Damascus University"
         },
         {
             "Rank": 140,
@@ -5672,7 +5811,8 @@
                     "Score": 0,
                     "Penalty": 7
                 }
-            }
+            },
+            "TeamName": "ITESM Campus Guadalajara"
         },
         {
             "Rank": 141,
@@ -5687,7 +5827,8 @@
                     "Score": 0,
                     "Penalty": 3
                 }
-            }
+            },
+            "TeamName": "Kabul University"
         }
     ]
 }

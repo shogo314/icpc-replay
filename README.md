@@ -57,7 +57,7 @@ npm install
 
 2026年12月6日にJakarta・NWERC・北米・北ユーラシアの15件（Division別）、延べ1,066チームの順位表を追加しました。出典・開催日・変換時の照合結果は[順位表リポジトリの調査メモ](https://github.com/shogo314/icpc_standings#今シーズンの追加大会調査メモ)にまとめています。Moscow、凍結中のMid-Central D2など、変換を保留した大会は含めていません。
 
-Jakarta・Belarus・Southern and Volga Russiaの本戦日は未確定のため、開催日による並び替えには使っていません。グラフの順位は収録チーム内で計算するため、ゲストを除いたBelarusなどでは原順位表の順位と異なる場合があります。
+Jakartaは[公式Rundown](https://competition.binus.ac.id/icpc2026/index/rundown)で本戦日を2026年11月29日と確認し、開催順に反映しています。Belarus・Southern and Volga Russiaの本戦日は未確定のため、開催日による並び替えには使っていません。グラフの順位は収録チーム内で計算するため、ゲストを除いたBelarusなどでは原順位表の順位と異なる場合があります。
 
 ### グラフ画像をXに投稿する
 

@@ -67,7 +67,7 @@ type Contest = {
 // シーズンは予選からWorld Finalsまでの大会系列を表し、開催年とは分けて管理する。
 // heldOn は競技本番の現地日付。
 export const contest_data: Contest[] = [
-    { id: "2026_jakarta", name: "ICPC 2026 Asia Jakarta Regional", season: "2026–2027", region: "asia-pacific", tieBreakOnLastSolve: true },
+    { id: "2026_jakarta", name: "ICPC 2026 Asia Jakarta Regional", season: "2026–2027", region: "asia-pacific", heldOn: "2026-11-29", tieBreakOnLastSolve: true },
     { id: "2026_nwerc", name: "ICPC 2026 Northwestern Europe Regional Contest (NWERC)", season: "2026–2027", region: "europe", heldOn: "2026-11-29", tieBreakOnLastSolve: true },
     { id: "2026_ural", name: "ICPC 2026 Ural Regional", season: "2026–2027", region: "northern-eurasia", heldOn: "2026-11-14", tieBreakOnLastSolve: true },
     { id: "2026_northwestern_russia", name: "ICPC 2026 Northwestern Russia Regional", season: "2026–2027", region: "northern-eurasia", heldOn: "2026-11-14", tieBreakOnLastSolve: true },

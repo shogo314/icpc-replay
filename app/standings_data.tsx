@@ -39,6 +39,22 @@ import standings_2025_yokohama from "../public/json/standings_2025_yokohama.json
 import standings_2026_asia_pacific from "../public/json/standings_2026_asia_pacific.json";
 import standings_2026_domestic from "../public/json/standings_2026_domestic.json";
 
+import standings_2026_jakarta from "../public/json/standings_2026_jakarta.json";
+import standings_2026_nwerc from "../public/json/standings_2026_nwerc.json";
+import standings_2026_ural from "../public/json/standings_2026_ural.json";
+import standings_2026_northwestern_russia from "../public/json/standings_2026_northwestern_russia.json";
+import standings_2026_kazakhstan from "../public/json/standings_2026_kazakhstan.json";
+import standings_2026_belarus from "../public/json/standings_2026_belarus.json";
+import standings_2026_southern_volga_russia from "../public/json/standings_2026_southern_volga_russia.json";
+import standings_2026_rocky_mountain_d1 from "../public/json/standings_2026_rocky_mountain_d1.json";
+import standings_2026_mid_central_d1 from "../public/json/standings_2026_mid_central_d1.json";
+import standings_2026_mid_atlantic_d1 from "../public/json/standings_2026_mid_atlantic_d1.json";
+import standings_2026_south_central_d1 from "../public/json/standings_2026_south_central_d1.json";
+import standings_2026_southeast_d1 from "../public/json/standings_2026_southeast_d1.json";
+import standings_2026_mid_atlantic_d2 from "../public/json/standings_2026_mid_atlantic_d2.json";
+import standings_2026_south_central_d2 from "../public/json/standings_2026_south_central_d2.json";
+import standings_2026_southeast_d2 from "../public/json/standings_2026_southeast_d2.json";
+
 type Contest = {
     id: string;
     name: string;
@@ -51,6 +67,21 @@ type Contest = {
 // シーズンは予選からWorld Finalsまでの大会系列を表し、開催年とは分けて管理する。
 // heldOn は競技本番の現地日付。
 export const contest_data: Contest[] = [
+    { id: "2026_jakarta", name: "ICPC 2026 Asia Jakarta Regional", season: "2026–2027", region: "asia-pacific", tieBreakOnLastSolve: true },
+    { id: "2026_nwerc", name: "ICPC 2026 Northwestern Europe Regional Contest (NWERC)", season: "2026–2027", region: "europe", heldOn: "2026-11-29", tieBreakOnLastSolve: true },
+    { id: "2026_ural", name: "ICPC 2026 Ural Regional", season: "2026–2027", region: "northern-eurasia", heldOn: "2026-11-14", tieBreakOnLastSolve: true },
+    { id: "2026_northwestern_russia", name: "ICPC 2026 Northwestern Russia Regional", season: "2026–2027", region: "northern-eurasia", heldOn: "2026-11-14", tieBreakOnLastSolve: true },
+    { id: "2026_kazakhstan", name: "ICPC 2026 Kazakhstan Regional", season: "2026–2027", region: "northern-eurasia", heldOn: "2026-11-14", tieBreakOnLastSolve: true },
+    { id: "2026_belarus", name: "ICPC 2026 Belarus Regional", season: "2026–2027", region: "northern-eurasia", tieBreakOnLastSolve: true },
+    { id: "2026_southern_volga_russia", name: "ICPC 2026 Southern and Volga Russia Regional", season: "2026–2027", region: "northern-eurasia", tieBreakOnLastSolve: true },
+    { id: "2026_rocky_mountain_d1", name: "ICPC 2026 North America Rocky Mountain Regional (D1)", season: "2026–2027", region: "north-america", heldOn: "2026-10-31", tieBreakOnLastSolve: true },
+    { id: "2026_mid_central_d1", name: "ICPC 2026 North America Mid-Central Regional (D1)", season: "2026–2027", region: "north-america", heldOn: "2026-10-31", tieBreakOnLastSolve: true },
+    { id: "2026_mid_atlantic_d1", name: "ICPC 2026 North America Mid-Atlantic Regional (D1)", season: "2026–2027", region: "north-america", heldOn: "2026-11-07", tieBreakOnLastSolve: true },
+    { id: "2026_south_central_d1", name: "ICPC 2026 North America South Central Regional (D1)", season: "2026–2027", region: "north-america", heldOn: "2026-11-07", tieBreakOnLastSolve: true },
+    { id: "2026_southeast_d1", name: "ICPC 2026 North America Southeast Regional (D1)", season: "2026–2027", region: "north-america", heldOn: "2026-11-07", tieBreakOnLastSolve: true },
+    { id: "2026_mid_atlantic_d2", name: "ICPC 2026 North America Mid-Atlantic Regional (D2)", season: "2026–2027", region: "north-america", heldOn: "2026-11-07", tieBreakOnLastSolve: true },
+    { id: "2026_south_central_d2", name: "ICPC 2026 North America South Central Regional (D2)", season: "2026–2027", region: "north-america", heldOn: "2026-11-07", tieBreakOnLastSolve: true },
+    { id: "2026_southeast_d2", name: "ICPC 2026 North America Southeast Regional (D2)", season: "2026–2027", region: "north-america", heldOn: "2026-11-07", tieBreakOnLastSolve: true },
     { id: "2026_seoul", name: "ICPC 2026 Asia Seoul Regional", season: "2026–2027", region: "asia-pacific", heldOn: "2026-11-14" },
     { id: "2026_north_central", name: "ICPC 2026 North America North Central Regional", season: "2026–2027", region: "north-america", heldOn: "2026-11-07", tieBreakOnLastSolve: true },
     { id: "2026_east_central", name: "ICPC 2026 North America East Central Regional", season: "2026–2027", region: "north-america", heldOn: "2026-11-08", tieBreakOnLastSolve: true },
@@ -103,6 +134,21 @@ export const contestGroups = [...regions, { slug: "world-finals", name: "World F
     .filter(({ contests }) => contests.length > 0);
 
 export const json_data = {
+    "2026_jakarta": standings_2026_jakarta,
+    "2026_nwerc": standings_2026_nwerc,
+    "2026_ural": standings_2026_ural,
+    "2026_northwestern_russia": standings_2026_northwestern_russia,
+    "2026_kazakhstan": standings_2026_kazakhstan,
+    "2026_belarus": standings_2026_belarus,
+    "2026_southern_volga_russia": standings_2026_southern_volga_russia,
+    "2026_rocky_mountain_d1": standings_2026_rocky_mountain_d1,
+    "2026_mid_central_d1": standings_2026_mid_central_d1,
+    "2026_mid_atlantic_d1": standings_2026_mid_atlantic_d1,
+    "2026_south_central_d1": standings_2026_south_central_d1,
+    "2026_southeast_d1": standings_2026_southeast_d1,
+    "2026_mid_atlantic_d2": standings_2026_mid_atlantic_d2,
+    "2026_south_central_d2": standings_2026_south_central_d2,
+    "2026_southeast_d2": standings_2026_southeast_d2,
     "2026_seoul": standings_2026_seoul,
     "2026_north_central": standings_2026_north_central,
     "2026_east_central": standings_2026_east_central,

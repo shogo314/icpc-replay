@@ -1,4 +1,5 @@
 import { regions } from "./regions/regions";
+import standings_2026_yokohama from "../public/json/standings_2026_yokohama.json";
 import standings_2026_seoul from "../public/json/standings_2026_seoul.json";
 import standings_2026_north_central from "../public/json/standings_2026_north_central.json";
 import standings_2026_east_central from "../public/json/standings_2026_east_central.json";
@@ -67,6 +68,7 @@ type Contest = {
 // シーズンは予選からWorld Finalsまでの大会系列を表し、開催年とは分けて管理する。
 // heldOn は競技本番の現地日付。
 export const contest_data: Contest[] = [
+    { id: "2026_yokohama", name: "ICPC 2026 Asia Yokohama Regional", season: "2026–2027", region: "asia-pacific", heldOn: "2026-12-06", tieBreakOnLastSolve: true },
     { id: "2026_jakarta", name: "ICPC 2026 Asia Jakarta Regional", season: "2026–2027", region: "asia-pacific", heldOn: "2026-11-29", tieBreakOnLastSolve: true },
     { id: "2026_nwerc", name: "ICPC 2026 Northwestern Europe Regional Contest (NWERC)", season: "2026–2027", region: "europe", heldOn: "2026-11-29", tieBreakOnLastSolve: true },
     { id: "2026_ural", name: "ICPC 2026 Ural Regional", season: "2026–2027", region: "northern-eurasia", heldOn: "2026-11-14", tieBreakOnLastSolve: true },
@@ -134,6 +136,7 @@ export const contestGroups = [...regions, { slug: "world-finals", name: "World F
     .filter(({ contests }) => contests.length > 0);
 
 export const json_data = {
+    "2026_yokohama": standings_2026_yokohama,
     "2026_jakarta": standings_2026_jakarta,
     "2026_nwerc": standings_2026_nwerc,
     "2026_ural": standings_2026_ural,

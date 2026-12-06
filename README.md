@@ -57,7 +57,7 @@ npm install
 
 2026年12月6日にYokohama・Jakarta・NWERC・北米・北ユーラシアの16件（Division別）、延べ1,127チームの順位表を追加しました。出典・開催日・変換時の照合結果は[順位表リポジトリの調査メモ](https://github.com/shogo314/icpc_standings#今シーズンの追加大会調査メモ)にまとめています。Moscow、凍結中のMid-Central D2など、変換を保留した大会は含めていません。
 
-Jakartaは[公式Rundown](https://competition.binus.ac.id/icpc2026/index/rundown)で本戦日を2026年11月29日と確認し、開催順に反映しています。Belarus・Southern and Volga Russiaの本戦日は未確定のため、開催日による並び替えには使っていません。グラフの順位は収録チーム内で計算するため、ゲストを除いたBelarusなどでは原順位表の順位と異なる場合があります。
+Jakartaは[公式Rundown](https://competition.binus.ac.id/icpc2026/index/rundown)で本戦日を2026年11月29日と確認し、開催順に反映しています。Belarusは[大会アーカイブ](https://codeforces.com/gym/106840)に基づく2026年11月15日、Southern and Volga Russiaは[主催者の公式日程](https://contest.sgu.ru/2026/schedule)に基づく11月10日を本戦日として登録しています。グラフの順位は収録チーム内で計算するため、ゲストを除いたBelarusなどでは原順位表の順位と異なる場合があります。
 
 横浜2026は凍結解除後の61チーム・13問を収録しました。正解数・ペナルティ・問題別集計を元表と照合し、同点時は最終正解時刻で比較する設定です。
 

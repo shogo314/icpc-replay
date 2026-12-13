@@ -1,3 +1,4 @@
+import standings_2026_shanghai from "../public/json/standings_2026_shanghai.json";
 import standings_2026_danang from "../public/json/standings_2026_danang.json";
 import { regions } from "./regions/regions";
 import standings_2026_yokohama from "../public/json/standings_2026_yokohama.json";
@@ -101,6 +102,7 @@ export const contest_data: Contest[] = [
     { id: "2026_chengdu", name: "ICPC 2026 Asia Chengdu Regional", season: "2026–2027", region: "asia-east", heldOn: "2026-10-25", tieBreakOnLastSolve: true },
     { id: "2026_wuhan", name: "ICPC 2026 Asia Wuhan Regional", season: "2026–2027", region: "asia-east", heldOn: "2026-11-01", tieBreakOnLastSolve: true },
     { id: "2026_nanjing", name: "ICPC 2026 Asia Nanjing Regional", season: "2026–2027", region: "asia-east", heldOn: "2026-11-08", tieBreakOnLastSolve: true },
+    { id: "2026_shanghai", name: "ICPC 2026 Asia Shanghai Regional", season: "2026–2027", region: "asia-east", heldOn: "2026-12-06", tieBreakOnLastSolve: true },
     { id: "2026_shenyang", name: "ICPC 2026 Asia Shenyang Regional", season: "2026–2027", region: "asia-east", heldOn: "2026-11-15", tieBreakOnLastSolve: true },
     { id: "2026_domestic", name: "ICPC 2026 日本 国内予選", season: "2026–2027", region: "asia-pacific", heldOn: "2026-07-03" },
     { id: "2026_asia_pacific", name: "The 2026 ICPC Asia Pacific Championship", season: "2025–2026", region: "asia-pacific", heldOn: "2026-03-08" },
@@ -170,6 +172,7 @@ export const json_data = {
     "2026_chengdu": standings_2026_chengdu,
     "2026_wuhan": standings_2026_wuhan,
     "2026_nanjing": standings_2026_nanjing,
+    "2026_shanghai": standings_2026_shanghai,
     "2026_shenyang": standings_2026_shenyang,
     "2022_yokohama": standings_2022_yokohama,
     "2023_domestic": standings_2023_domestic,

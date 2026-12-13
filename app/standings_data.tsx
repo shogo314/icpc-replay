@@ -1,3 +1,4 @@
+import standings_2026_nef from "../public/json/standings_2026_nef.json";
 import standings_2026_yunlin from "../public/json/standings_2026_yunlin.json";
 import standings_2026_shanghai from "../public/json/standings_2026_shanghai.json";
 import standings_2026_danang from "../public/json/standings_2026_danang.json";
@@ -76,6 +77,7 @@ export const contest_data: Contest[] = [
     { id: "2026_yokohama", name: "ICPC 2026 Asia Yokohama Regional", season: "2026–2027", region: "asia-pacific", heldOn: "2026-12-06", tieBreakOnLastSolve: true },
     { id: "2026_jakarta", name: "ICPC 2026 Asia Jakarta Regional", season: "2026–2027", region: "asia-pacific", heldOn: "2026-11-29", tieBreakOnLastSolve: true },
     { id: "2026_nwerc", name: "ICPC 2026 Northwestern Europe Regional Contest (NWERC)", season: "2026–2027", region: "europe", heldOn: "2026-11-29", tieBreakOnLastSolve: true },
+    { id: "2026_nef", name: "ICPC 2026 Northern Eurasia Finals", season: "2026–2027", region: "northern-eurasia", heldOn: "2026-12-13" },
     { id: "2026_ural", name: "ICPC 2026 Ural Regional", season: "2026–2027", region: "northern-eurasia", heldOn: "2026-11-14", tieBreakOnLastSolve: true },
     { id: "2026_northwestern_russia", name: "ICPC 2026 Northwestern Russia Regional", season: "2026–2027", region: "northern-eurasia", heldOn: "2026-11-14", tieBreakOnLastSolve: true },
     { id: "2026_kazakhstan", name: "ICPC 2026 Kazakhstan Regional", season: "2026–2027", region: "northern-eurasia", heldOn: "2026-11-14", tieBreakOnLastSolve: true },
@@ -147,6 +149,7 @@ export const json_data = {
     "2026_yokohama": standings_2026_yokohama,
     "2026_jakarta": standings_2026_jakarta,
     "2026_nwerc": standings_2026_nwerc,
+    "2026_nef": standings_2026_nef,
     "2026_ural": standings_2026_ural,
     "2026_northwestern_russia": standings_2026_northwestern_russia,
     "2026_kazakhstan": standings_2026_kazakhstan,

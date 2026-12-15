@@ -13,7 +13,7 @@ type Region = {
   guide?: {
     qualification: string;
     contests: ContestExample[];
-    championship: ContestExample;
+    championship: ContestExample & { start?: string; end?: string };
   };
 };
 
@@ -65,6 +65,8 @@ export const regions: Region[] = [
       ],
       championship: {
         name: "ICPC Asia East Continent Final",
+        start: "2027-01-26",
+        end: "2027-01-28",
         description: "各リージョナルから選ばれたチームなどが集まるAsia Eastの決勝です。2027年1月26日〜28日に杭州で開催予定で、この決勝の成績からWorld Finalsに進むチームもあります。",
         url: "https://icpc.pku.edu.cn/ssxx/bed2c89264fd4d90b08bc93036051186.htm",
       },
@@ -124,6 +126,8 @@ export const regions: Region[] = [
       ],
       championship: {
         name: "ICPC Europe Championship（EUC）",
+        start: "2027-02-12",
+        end: "2027-02-14",
         description: "2027年は2月12日〜14日にオランダのアイントホーフェンで開催予定です。公開中のルール案では、4つのリージョナルにWorld Finalsへの直接出場枠があり、EUCでも追加の出場枠が決まります。",
         url: "https://euc.icpc.global/home-2027/rules/",
       },
@@ -150,6 +154,8 @@ export const regions: Region[] = [
       ],
       championship: {
         name: "ICPC Latin America Championship（LAC）",
+        start: "2027-07-13",
+        end: "2027-07-17",
         description: "地域選手権の成績からWorld Finalsへの出場チームが選ばれます。2027年は7月13日〜17日にメキシコのモンテレイで開催予定です。",
         url: "https://www.icpclatam.org/championships/lac2027/",
       },
@@ -176,6 +182,8 @@ export const regions: Region[] = [
       ],
       championship: {
         name: "ICPC North America Championship（NAC）",
+        start: "2027-03-16",
+        end: "2027-03-21",
         description: "リージョナルから選ばれたチームが競い、World Finalsへの出場枠が決まります。2027年は3月16日〜21日に米国ユタ州のブリガムヤング大学で開催され、北米4ディビジョンの優勝チームも決まります。",
         url: "https://nac.icpc.global/",
       },
@@ -202,6 +210,8 @@ export const regions: Region[] = [
       ],
       championship: {
         name: "Northern Eurasia Finals",
+        start: "2026-12-11",
+        end: "2026-12-13",
         description: "各リージョナルから選ばれたチームが集まり、上位チームがWorld Finalsに進みます。2026–2027シーズンの決勝は2026年12月11日〜13日の予定です。",
         url: "https://nerc.icpc.global/information/index.html",
       },

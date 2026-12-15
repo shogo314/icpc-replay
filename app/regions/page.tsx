@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "../header";
 import Footer from "../footer";
+import { worldFinals } from "./regional-schedules";
 import { getRegionGuideHref, regions } from "./regions";
 
 export const metadata: Metadata = {
@@ -39,6 +40,7 @@ export default function RegionsPage() {
             リージョナルや地域選手権の成績をもとに、各地域のルールに従ってWorld Finalsへの出場チームが決まります。
           </p>
           <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-1">
+            <li><Link href="/calendar" className="underline">ICPCカレンダー</Link></li>
             <li><a href="#world-finals" className="underline">World Finals</a></li>
             <li><a href="#regional-contests" className="underline">8地域の大会</a></li>
             <li>
@@ -60,14 +62,14 @@ export default function RegionsPage() {
 
           <div className="mt-4 rounded-lg border border-gray-200 bg-white p-4">
             <h3 className="text-lg font-semibold text-gray-800">
-              2026 ICPC World Finals Dubai
+              {worldFinals.name}
             </h3>
             <p className="mt-1">
-              第50回大会は、<time dateTime="2027-04-04">2027年4月4日</time>〜<time dateTime="2027-04-09">9日</time>に
+              第50回大会は、<time dateTime={worldFinals.start}>2027年4月4日</time>〜<time dateTime={worldFinals.end}>9日</time>に
               アラブ首長国連邦のドバイで開催予定です。
             </p>
             <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1">
-              <a href="https://worldfinals.icpc.global/2026/" className="underline">
+              <a href={worldFinals.url} className="underline">
                 ドバイ大会公式サイト
               </a>
               <a href="https://worldfinals.icpc.global/2026/about/" className="underline">

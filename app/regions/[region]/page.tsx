@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import Header from "../../header";
 import Footer from "../../footer";
-import { regionalSchedules } from "../regional-schedules";
+import { formatContestDates, regionalSchedules } from "../regional-schedules";
 import { regions } from "../regions";
 
 type RegionPageProps = {
@@ -59,12 +59,12 @@ export default async function RegionPage({ params }: RegionPageProps) {
                 </tr>
               </thead>
               <tbody className="divide-y divide-gray-200">
-                {schedule.events.map(({ name, date, url }) => (
-                  <tr key={name} className="align-top">
+                {schedule.events.map((event) => (
+                  <tr key={event.name} className="align-top">
                     <th scope="row" className="px-3 py-2 font-medium sm:px-4">
-                      {url ? <a href={url} className="underline">{name}</a> : name}
+                      {event.url ? <a href={event.url} className="underline">{event.name}</a> : event.name}
                     </th>
-                    <td className="px-3 py-2 sm:px-4">{date}</td>
+                    <td className="px-3 py-2 sm:px-4">{formatContestDates(event)}</td>
                   </tr>
                 ))}
               </tbody>

@@ -9,7 +9,10 @@ export default function Header() {
             ICPC Replay
           </Link>
         </p>
-        <nav aria-label="サイト内ナビゲーション">
+        <nav aria-label="サイト内ナビゲーション" className="flex flex-wrap gap-x-4 gap-y-1">
+          <Link href="/calendar" className="text-sm font-medium">
+            ICPCカレンダー
+          </Link>
           <Link href="/regions" className="text-sm font-medium">
             大会ガイド
           </Link>

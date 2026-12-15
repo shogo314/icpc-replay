@@ -11,8 +11,10 @@ a {
 }
 
 /* 3. ボタンのベーススタイル */
-button {
-  @apply rounded px-4 py-2 bg-blue-500 text-white hover:bg-blue-600 transition;
+@layer base {
+  button {
+    @apply rounded px-4 py-2 bg-blue-500 text-white hover:bg-blue-600 transition;
+  }
 }
 
 /* 4. カスタム見出し */

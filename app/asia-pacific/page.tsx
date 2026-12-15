@@ -2,62 +2,12 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "../header";
 import Footer from "../footer";
+import { asiaPacificRegionals, formatContestDates, southPacificRegional } from "../regions/regional-schedules";
 
 export const metadata: Metadata = {
   title: "ICPC Asia Pacific | ICPC Replay",
   description: "ICPC Asia Pacificの大会の流れと、各国・地域の国内大会、リージョナルを紹介します。",
 };
-
-const regionals = [
-  {
-    country: "韓国",
-    preliminary: {
-      name: "Korea National First Round",
-      url: "https://icpckorea.org/2026-seoul/2026-preliminary/",
-    },
-    regional: {
-      name: "Seoul Regional",
-      url: "https://icpc.global/regionals/finder/Seoul-2027",
-    },
-    dates: "11月13日〜14日",
-  },
-  {
-    country: "インドネシア",
-    preliminary: {
-      name: "Indonesia National Contest",
-      url: "https://registration.nerc.icpc.global/regionals/finder/Jakarta-National-2027",
-    },
-    regional: {
-      name: "Jakarta Regional",
-      url: "https://icpc-idn.github.io/web-icpc/2026/regional/registration/",
-    },
-    dates: "11月28日〜30日",
-  },
-  {
-    country: "日本",
-    preliminary: { name: "日本国内予選", url: "https://icpc.jp/2026/domestic/" },
-    regional: { name: "Yokohama Regional", url: "https://icpc.jp/2026/regional/" },
-    dates: "12月5日〜6日",
-  },
-  {
-    country: "ベトナム",
-    preliminary: {
-      name: "Vietnam National Programming Contest",
-      url: "https://icpc.global/regionals/finder/vietnam-national",
-    },
-    regional: { name: "Danang Regional", url: "https://acm-icpc.olp.vn/schedule" },
-    dates: "12月10日〜11日",
-  },
-  {
-    country: "台湾",
-    preliminary: {
-      name: "Taiwan Online Programming Contest (TOPC)",
-      url: "https://www.icpc.tw/en/events/2026-topc/",
-    },
-    regional: { name: "Yunlin Regional", url: "https://www.icpc.tw/en/events/2026/" },
-    dates: "12月12日〜14日",
-  },
-];
 
 const regionalGuide = "https://apac.icpc.global/regionals/";
 
@@ -105,7 +55,7 @@ export default function AsiaPacificPage() {
                 </tr>
               </thead>
               <tbody className="divide-y divide-gray-200">
-                {regionals.map(({ country, preliminary, regional, dates }) => (
+                {asiaPacificRegionals.map(({ country, preliminary, regional, start, end }) => (
                   <tr key={country} className="align-top">
                     <th scope="row" className="px-2 py-3 font-medium sm:px-4">{country}</th>
                     <td className="px-2 py-3 [overflow-wrap:anywhere] sm:px-4">
@@ -113,7 +63,7 @@ export default function AsiaPacificPage() {
                     </td>
                     <td className="px-2 py-3 sm:px-4">
                       <a href={regional.url} className="underline">{regional.name}</a>
-                      <span className="mt-1 block text-sm text-gray-600">{dates}</span>
+                      <span className="mt-1 block text-sm text-gray-600">{formatContestDates({ name: regional.name, start, end }, false)}</span>
                     </td>
                   </tr>
                 ))}
@@ -129,8 +79,8 @@ export default function AsiaPacificPage() {
             <a href="https://registration.nerc.icpc.global/regionals/finder/APSEP-2026" className="underline">2025–2026シーズンの大会一覧</a>
           </p>
           <p className="mt-3">
-            南太平洋（オーストラリア、ニュージーランドなど）には、独自のリージョナルである<a href="https://sppcontests.org/icpc-2026/" className="underline">South Pacific Independent Regional Contest</a>があります。
-            2026年は10月10日〜12日にシドニーで開催されました。
+            南太平洋（オーストラリア、ニュージーランドなど）には、独自のリージョナルである<a href={southPacificRegional.url} className="underline">{southPacificRegional.name}</a>があります。
+            {formatContestDates(southPacificRegional)}にシドニーで開催されました。
             World Finalsの出場チームはこの大会で選ばれ、上位2チームはAsia Pacific Championshipにも招待されます。
           </p>
         </section>

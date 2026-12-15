@@ -90,7 +90,15 @@ const solvedLabelPlugin: Plugin<"scatter"> = {
   },
 };
 
-function rank_and_solved(contest: string, id: number, time: number, tieBreakOnLastSolve: boolean): [number, string[]] {
+function rank_and_solved(
+  contest: string,
+  id: number,
+  time: number,
+  { tieBreakOnLastSolve = false, penaltyResolution = 1 }: {
+    tieBreakOnLastSolve?: boolean;
+    penaltyResolution?: number;
+  } = {},
+): [number, string[]] {
   const { ContestData, StandingsData } = json_data[contest];
   const wrongAttemptPenalty = ContestData.Penalty;
   let score = 0;
@@ -111,6 +119,7 @@ function rank_and_solved(contest: string, id: number, time: number, tieBreakOnLa
     }
   }
 
+  const rankedPenalty = Math.floor(penalty / penaltyResolution);
   let rank = 1;
   for (let i = 0; i < StandingsData.length; i++) {
     if (i === id) continue;
@@ -126,11 +135,12 @@ function rank_and_solved(contest: string, id: number, time: number, tieBreakOnLa
         otherLastSolve = Math.max(otherLastSolve, task.Elapsed);
       }
     }
+    const otherRankedPenalty = Math.floor(otherPenalty / penaltyResolution);
     if (
       otherScore > score ||
       (otherScore === score && (
-        otherPenalty < penalty ||
-        (otherPenalty === penalty && tieBreakOnLastSolve && otherLastSolve < lastSolve)
+        otherRankedPenalty < rankedPenalty ||
+        (otherRankedPenalty === rankedPenalty && tieBreakOnLastSolve && otherLastSolve < lastSolve)
       ))
     ) {
       rank++;
@@ -177,7 +187,6 @@ function Chart({ contest, teams }: { contest: string; teams: string[] }) {
   const chartRef = useRef<ChartJS<"scatter"> | null>(null);
   const contestMetadata = contest_data.find(c => c.id === contest);
   const contest_name = contestMetadata?.name ?? "";
-  const tieBreakOnLastSolve = contestMetadata?.tieBreakOnLastSolve ?? false;
 
   const datasets = teams.map((team, index) => {
     const id = json_data[contest].StandingsData.findIndex(t => t.TeamName === team);
@@ -192,7 +201,7 @@ function Chart({ contest, teams }: { contest: string; teams: string[] }) {
     let peakRank: number | null = null;
 
     for (let i = 0; i <= json_data[contest].ContestData.Duration; i++) {
-      const [r, solved] = rank_and_solved(contest, id, i, tieBreakOnLastSolve);
+      const [r, solved] = rank_and_solved(contest, id, i, contestMetadata);
 
       if (ranks.length >= 2 && ranks[ranks.length - 1] === r && ranks[ranks.length - 2] === r && !presolved) {
         labels.pop();
@@ -263,7 +272,7 @@ function Chart({ contest, teams }: { contest: string; teams: string[] }) {
             const time = context.parsed.x;
             const teamLabel = context.dataset.label;
             const teamId = json_data[contest].StandingsData.findIndex(t => t.TeamName === teamLabel);
-            const [, solved] = rank_and_solved(contest, teamId, time, tieBreakOnLastSolve);
+            const [, solved] = rank_and_solved(contest, teamId, time, contestMetadata);
             const solvedStr = solved.length > 0 ? `Solved: ${solved.join(", ")}` : "No problems solved at this time";
             return `Rank: ${context.parsed.y}, ${solvedStr}`;
           },

@@ -1,0 +1,3485 @@
+{
+    "ContestData": {
+        "UnitTime": "minute",
+        "Penalty": 20,
+        "Duration": 300,
+        "TaskInfo": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+        ]
+    },
+    "StandingsData": [
+        {
+            "Rank": 1,
+            "TeamName": "MIR",
+            "University": "Neapolis University Pafos",
+            "TotalResult": {
+                "Score": 8,
+                "Penalty": 1352
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 113,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "B": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 159,
+                    "Score": 1,
+                    "Penalty": 5
+                },
+                "E": {
+                    "Elapsed": 270,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "F": {
+                    "Elapsed": 202,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "G": {
+                    "Elapsed": 69,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "H": {
+                    "Elapsed": 154,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "I": {
+                    "Elapsed": 16,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "K": {
+                    "Elapsed": 129,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "M": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 2,
+            "TeamName": "[UAIC] TheOnesWhoKnock",
+            "University": "Alexandru Ioan Cuza University of Iași",
+            "TotalResult": {
+                "Score": 8,
+                "Penalty": 1467
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 66,
+                    "Score": 1,
+                    "Penalty": 6
+                },
+                "B": {
+                    "Elapsed": 162,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 234,
+                    "Score": 1,
+                    "Penalty": 6
+                },
+                "E": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 15
+                },
+                "F": {
+                    "Elapsed": 81,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "G": {
+                    "Elapsed": 131,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "H": {
+                    "Elapsed": 142,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "I": {
+                    "Elapsed": 30,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "K": {
+                    "Elapsed": 221,
+                    "Score": 1,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 3,
+            "TeamName": "[UAIC] NTT",
+            "University": "Alexandru Ioan Cuza University of Iași",
+            "TotalResult": {
+                "Score": 7,
+                "Penalty": 972
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 125,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "B": {
+                    "Elapsed": 274,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "E": {
+                    "Elapsed": 152,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "G": {
+                    "Elapsed": 44,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "H": {
+                    "Elapsed": 173,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "I": {
+                    "Elapsed": 18,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "J": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "K": {
+                    "Elapsed": 106,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "L": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "M": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 4,
+            "TeamName": "Maraton",
+            "University": "University of Bucharest",
+            "TotalResult": {
+                "Score": 7,
+                "Penalty": 1131
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 28,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "B": {
+                    "Elapsed": 262,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 8
+                },
+                "E": {
+                    "Elapsed": 146,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "G": {
+                    "Elapsed": 238,
+                    "Score": 1,
+                    "Penalty": 6
+                },
+                "H": {
+                    "Elapsed": 62,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "I": {
+                    "Elapsed": 8,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "K": {
+                    "Elapsed": 167,
+                    "Score": 1,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 5,
+            "TeamName": "Bacterii3",
+            "University": "POLITEHNICA University of Bucharest",
+            "TotalResult": {
+                "Score": 7,
+                "Penalty": 1388
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 154,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "B": {
+                    "Elapsed": 277,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 293,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "G": {
+                    "Elapsed": 224,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "H": {
+                    "Elapsed": 82,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "I": {
+                    "Elapsed": 19,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "K": {
+                    "Elapsed": 99,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 6,
+            "TeamName": "Fizičari",
+            "University": "University of Belgrade",
+            "TotalResult": {
+                "Score": 6,
+                "Penalty": 952
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 85,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "C": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 11
+                },
+                "E": {
+                    "Elapsed": 168,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "G": {
+                    "Elapsed": 157,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "H": {
+                    "Elapsed": 242,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "I": {
+                    "Elapsed": 29,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "K": {
+                    "Elapsed": 131,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 7,
+            "TeamName": "Segment Three",
+            "University": "National Technical University of Athens",
+            "TotalResult": {
+                "Score": 6,
+                "Penalty": 1255
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 166,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "E": {
+                    "Elapsed": 270,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "G": {
+                    "Elapsed": 208,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "H": {
+                    "Elapsed": 286,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "I": {
+                    "Elapsed": 24,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "K": {
+                    "Elapsed": 141,
+                    "Score": 1,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 8,
+            "TeamName": "FMI-1",
+            "University": "Sofia University",
+            "TotalResult": {
+                "Score": 6,
+                "Penalty": 1304
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 87,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 292,
+                    "Score": 1,
+                    "Penalty": 9
+                },
+                "E": {
+                    "Elapsed": 66,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "G": {
+                    "Elapsed": 213,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "H": {
+                    "Elapsed": 248,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "I": {
+                    "Elapsed": 18,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 9,
+            "TeamName": "FMI-3",
+            "University": "Sofia University",
+            "TotalResult": {
+                "Score": 5,
+                "Penalty": 873
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 65,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "G": {
+                    "Elapsed": 258,
+                    "Score": 1,
+                    "Penalty": 7
+                },
+                "H": {
+                    "Elapsed": 99,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "I": {
+                    "Elapsed": 12,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "K": {
+                    "Elapsed": 239,
+                    "Score": 1,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 10,
+            "TeamName": "Svirači",
+            "University": "University of Belgrade",
+            "TotalResult": {
+                "Score": 5,
+                "Penalty": 946
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 42,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "E": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "G": {
+                    "Elapsed": 160,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "H": {
+                    "Elapsed": 247,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "I": {
+                    "Elapsed": 74,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "K": {
+                    "Elapsed": 283,
+                    "Score": 1,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 11,
+            "TeamName": "A1",
+            "University": "POLITEHNICA University of Bucharest",
+            "TotalResult": {
+                "Score": 5,
+                "Penalty": 1004
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 112,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "G": {
+                    "Elapsed": 282,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "H": {
+                    "Elapsed": 122,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "I": {
+                    "Elapsed": 30,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "K": {
+                    "Elapsed": 198,
+                    "Score": 1,
+                    "Penalty": 3
+                }
+            }
+        },
+        {
+            "Rank": 12,
+            "TeamName": "BTC",
+            "University": "Middle East Technical University",
+            "TotalResult": {
+                "Score": 5,
+                "Penalty": 1018
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 107,
+                    "Score": 1,
+                    "Penalty": 5
+                },
+                "B": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 6
+                },
+                "G": {
+                    "Elapsed": 225,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "H": {
+                    "Elapsed": 191,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "I": {
+                    "Elapsed": 48,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "K": {
+                    "Elapsed": 127,
+                    "Score": 1,
+                    "Penalty": 6
+                },
+                "M": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 13,
+            "TeamName": "ucunculer",
+            "University": "Bilkent University",
+            "TotalResult": {
+                "Score": 5,
+                "Penalty": 1151
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 190,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "E": {
+                    "Elapsed": 112,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "G": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 6
+                },
+                "H": {
+                    "Elapsed": 290,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "I": {
+                    "Elapsed": 35,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "K": {
+                    "Elapsed": 264,
+                    "Score": 1,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 14,
+            "TeamName": "RAF 2",
+            "University": "Union University - Faculty of Computer Science",
+            "TotalResult": {
+                "Score": 4,
+                "Penalty": 461
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 74,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "G": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 9
+                },
+                "H": {
+                    "Elapsed": 134,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "I": {
+                    "Elapsed": 23,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "K": {
+                    "Elapsed": 210,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 15,
+            "TeamName": "BU Sefer Affetmiyoz",
+            "University": "Bogazici University",
+            "TotalResult": {
+                "Score": 4,
+                "Penalty": 518
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 65,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "E": {
+                    "Elapsed": 185,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "G": {
+                    "Elapsed": 129,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "I": {
+                    "Elapsed": 39,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "K": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 6
+                }
+            }
+        },
+        {
+            "Rank": 16,
+            "TeamName": "LNU_Turtles",
+            "University": "Ivan Franko National University of Lviv",
+            "TotalResult": {
+                "Score": 4,
+                "Penalty": 552
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 95,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "E": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "G": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 4
+                },
+                "H": {
+                    "Elapsed": 217,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "I": {
+                    "Elapsed": 30,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "K": {
+                    "Elapsed": 90,
+                    "Score": 1,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 17,
+            "TeamName": "√DIcomposition",
+            "University": "National and Kapodistrian University of Athens",
+            "TotalResult": {
+                "Score": 4,
+                "Penalty": 609
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 70,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "G": {
+                    "Elapsed": 92,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "H": {
+                    "Elapsed": 296,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "I": {
+                    "Elapsed": 31,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "K": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 9
+                }
+            }
+        },
+        {
+            "Rank": 18,
+            "TeamName": "UzhNU_Forever_Young",
+            "University": "Uzhhorod National University",
+            "TotalResult": {
+                "Score": 4,
+                "Penalty": 648
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 58,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 200,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 5
+                },
+                "I": {
+                    "Elapsed": 18,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "K": {
+                    "Elapsed": 292,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 19,
+            "TeamName": "Er frajeri",
+            "University": "University of Belgrade",
+            "TotalResult": {
+                "Score": 4,
+                "Penalty": 721
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 46,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "G": {
+                    "Elapsed": 145,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "I": {
+                    "Elapsed": 29,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "K": {
+                    "Elapsed": 261,
+                    "Score": 1,
+                    "Penalty": 8
+                }
+            }
+        },
+        {
+            "Rank": 20,
+            "TeamName": "Chess Speaks For Itself",
+            "University": "Neapolis University Pafos",
+            "TotalResult": {
+                "Score": 4,
+                "Penalty": 758
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 106,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "G": {
+                    "Elapsed": 211,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "H": {
+                    "Elapsed": 252,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "I": {
+                    "Elapsed": 49,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 21,
+            "TeamName": "[UAIC] Jeans&Bananas",
+            "University": "Alexandru Ioan Cuza University of Iași",
+            "TotalResult": {
+                "Score": 4,
+                "Penalty": 769
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 160,
+                    "Score": 1,
+                    "Penalty": 7
+                },
+                "E": {
+                    "Elapsed": 239,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "G": {
+                    "Elapsed": 195,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "I": {
+                    "Elapsed": 35,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "K": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 22,
+            "TeamName": "omada pou xanei den kerdizei",
+            "University": "National and Kapodistrian University of Athens",
+            "TotalResult": {
+                "Score": 4,
+                "Penalty": 893
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 138,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "G": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 4
+                },
+                "H": {
+                    "Elapsed": 289,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "I": {
+                    "Elapsed": 14,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "K": {
+                    "Elapsed": 292,
+                    "Score": 1,
+                    "Penalty": 6
+                }
+            }
+        },
+        {
+            "Rank": 23,
+            "TeamName": "Z3ro",
+            "University": "POLITEHNICA University of Bucharest",
+            "TotalResult": {
+                "Score": 4,
+                "Penalty": 896
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 123,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "G": {
+                    "Elapsed": 252,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 16
+                },
+                "I": {
+                    "Elapsed": 31,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "K": {
+                    "Elapsed": 230,
+                    "Score": 1,
+                    "Penalty": 9
+                }
+            }
+        },
+        {
+            "Rank": 24,
+            "TeamName": "ClaODEClutchers",
+            "University": "University of Bucharest",
+            "TotalResult": {
+                "Score": 4,
+                "Penalty": 918
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 196,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "E": {
+                    "Elapsed": 276,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "G": {
+                    "Elapsed": 164,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 9
+                },
+                "I": {
+                    "Elapsed": 42,
+                    "Score": 1,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 25,
+            "TeamName": "Solo pevači",
+            "University": "University of Belgrade",
+            "TotalResult": {
+                "Score": 3,
+                "Penalty": 322
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 56,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "G": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 5
+                },
+                "H": {
+                    "Elapsed": 176,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "I": {
+                    "Elapsed": 50,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 26,
+            "TeamName": "UBB_Billions_must_patch_PHP",
+            "University": "Babes-Bolyai University",
+            "TotalResult": {
+                "Score": 3,
+                "Penalty": 333
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 118,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "G": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "H": {
+                    "Elapsed": 107,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "I": {
+                    "Elapsed": 28,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "K": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 6
+                }
+            }
+        },
+        {
+            "Rank": 27,
+            "TeamName": "KSE_ragtag",
+            "University": "Kyiv School of Economics",
+            "TotalResult": {
+                "Score": 3,
+                "Penalty": 338
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 79,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "G": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                },
+                "H": {
+                    "Elapsed": 213,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "I": {
+                    "Elapsed": 26,
+                    "Score": 1,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 28,
+            "TeamName": "LNU_Red_Bulls",
+            "University": "Ivan Franko National University of Lviv",
+            "TotalResult": {
+                "Score": 3,
+                "Penalty": 430
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 82,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "H": {
+                    "Elapsed": 182,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "I": {
+                    "Elapsed": 66,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "K": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 29,
+            "TeamName": "LNTU_ipz_2022_1",
+            "University": "Lutsk National Technical University",
+            "TotalResult": {
+                "Score": 3,
+                "Penalty": 433
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 44,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "G": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "H": {
+                    "Elapsed": 267,
+                    "Score": 1,
+                    "Penalty": 5
+                },
+                "I": {
+                    "Elapsed": 22,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 30,
+            "TeamName": "Accepted on TC 100",
+            "University": "POLITEHNICA University of Bucharest",
+            "TotalResult": {
+                "Score": 3,
+                "Penalty": 446
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 4
+                },
+                "E": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "G": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 4
+                },
+                "H": {
+                    "Elapsed": 266,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "I": {
+                    "Elapsed": 36,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "K": {
+                    "Elapsed": 124,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 31,
+            "TeamName": "goattucmpe",
+            "University": "Istanbul Technical University",
+            "TotalResult": {
+                "Score": 3,
+                "Penalty": 529
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 84,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "G": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 11
+                },
+                "H": {
+                    "Elapsed": 258,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "I": {
+                    "Elapsed": 27,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "K": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "M": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 4
+                }
+            }
+        },
+        {
+            "Rank": 32,
+            "TeamName": "RAF 1",
+            "University": "Union University - Faculty of Computer Science",
+            "TotalResult": {
+                "Score": 3,
+                "Penalty": 592
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 159,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "C": {
+                    "Elapsed": 43,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "G": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 4
+                },
+                "I": {
+                    "Elapsed": 190,
+                    "Score": 1,
+                    "Penalty": 6
+                },
+                "K": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 33,
+            "TeamName": "The funniest guys",
+            "University": "Neapolis University Pafos",
+            "TotalResult": {
+                "Score": 3,
+                "Penalty": 618
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 213,
+                    "Score": 1,
+                    "Penalty": 6
+                },
+                "G": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 6
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "I": {
+                    "Elapsed": 20,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "K": {
+                    "Elapsed": 245,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "M": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 34,
+            "TeamName": "UBB_RadiantEfflorescence",
+            "University": "Babes-Bolyai University",
+            "TotalResult": {
+                "Score": 3,
+                "Penalty": 675
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 245,
+                    "Score": 1,
+                    "Penalty": 7
+                },
+                "G": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 18
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 15
+                },
+                "I": {
+                    "Elapsed": 16,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "K": {
+                    "Elapsed": 234,
+                    "Score": 1,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 35,
+            "TeamName": "KhNURE_Zakolot",
+            "University": "Kharkiv National University of Radio Electronics",
+            "TotalResult": {
+                "Score": 3,
+                "Penalty": 794
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 290,
+                    "Score": 1,
+                    "Penalty": 10
+                },
+                "E": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "G": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 5
+                },
+                "H": {
+                    "Elapsed": 196,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "I": {
+                    "Elapsed": 48,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "K": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 36,
+            "TeamName": "KSE_shnya",
+            "University": "Kyiv School of Economics",
+            "TotalResult": {
+                "Score": 3,
+                "Penalty": 881
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 244,
+                    "Score": 1,
+                    "Penalty": 13
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "H": {
+                    "Elapsed": 278,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "I": {
+                    "Elapsed": 39,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 37,
+            "TeamName": "BOUNary Search",
+            "University": "Bogazici University",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 146
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 78,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "G": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 6
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                },
+                "I": {
+                    "Elapsed": 48,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 38,
+            "TeamName": "Wrong answer on test 2",
+            "University": "National Technical University of Athens",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 170
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 105,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                },
+                "I": {
+                    "Elapsed": 25,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "K": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 39,
+            "TeamName": "NULP_Broccoli",
+            "University": "Lviv Polytechnic National University",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 179
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 122,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "G": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 5
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "I": {
+                    "Elapsed": 37,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 40,
+            "TeamName": "KhPI_Remnants_of_Persistence",
+            "University": "National Technical University \"Kharkiv Polytechnic Institute\"",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 191
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 119,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                },
+                "I": {
+                    "Elapsed": 52,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 41,
+            "TeamName": "Yippee",
+            "University": "University of Bucharest",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 193
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 130,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "I": {
+                    "Elapsed": 23,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "K": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 42,
+            "TeamName": "PAPAPAP",
+            "University": "National Technical University of Athens",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 195
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 92,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "G": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 10
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "I": {
+                    "Elapsed": 23,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 43,
+            "TeamName": "RBG",
+            "University": "National and Kapodistrian University of Athens",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 219
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 114,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "G": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "I": {
+                    "Elapsed": 45,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 44,
+            "TeamName": "Sienne Staigas",
+            "University": "Bogazici University",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 221
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 77,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "B": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "G": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 10
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 4
+                },
+                "I": {
+                    "Elapsed": 64,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "K": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 45,
+            "TeamName": "[UTCN] CCC",
+            "University": "Technical University of Cluj-Napoca",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 221
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 93,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "G": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 4
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "I": {
+                    "Elapsed": 68,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 46,
+            "TeamName": "ZPSU_IATbrothers",
+            "University": "Zhytomyr Polytechnic State University",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 235
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 161,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                },
+                "I": {
+                    "Elapsed": 34,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 47,
+            "TeamName": "UVT_Unsigned",
+            "University": "West University of Timisoara, Romania",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 248
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 176,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "I": {
+                    "Elapsed": 32,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 48,
+            "TeamName": "UCU_List",
+            "University": "Ukrainian Catholic University",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 251
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 188,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "I": {
+                    "Elapsed": 23,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "K": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                }
+            }
+        },
+        {
+            "Rank": 49,
+            "TeamName": "NULP_ThreeBodyProblem",
+            "University": "Lviv Polytechnic National University",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 265
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 159,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "I": {
+                    "Elapsed": 66,
+                    "Score": 1,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 50,
+            "TeamName": "NaUKMA_Brain404",
+            "University": "National University of Kyiv-Mohyla Academy",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 275
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 207,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "I": {
+                    "Elapsed": 28,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 51,
+            "TeamName": "FMI-4",
+            "University": "Sofia University",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 291
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 202,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "G": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                },
+                "I": {
+                    "Elapsed": 29,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "K": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 52,
+            "TeamName": "walking_charisma",
+            "University": "Middle East Technical University",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 301
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 96,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "I": {
+                    "Elapsed": 105,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "K": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 53,
+            "TeamName": "NULP_Prime",
+            "University": "Lviv Polytechnic National University",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 305
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 217,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "I": {
+                    "Elapsed": 28,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "K": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                }
+            }
+        },
+        {
+            "Rank": 54,
+            "TeamName": "buekipkutup2",
+            "University": "Hacettepe University",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 316
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 237,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "I": {
+                    "Elapsed": 39,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 55,
+            "TeamName": "KNU_PST",
+            "University": "Taras Shevchenko National University of Kyiv",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 328
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 156,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "G": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "I": {
+                    "Elapsed": 72,
+                    "Score": 1,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 56,
+            "TeamName": "UPT_Meeral",
+            "University": "POLITEHNICA University of Timisoara",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 335
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 154,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "I": {
+                    "Elapsed": 81,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "K": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 57,
+            "TeamName": "Sort and pray",
+            "University": "Athens University of Economics and Business",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 345
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 247,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 4
+                },
+                "I": {
+                    "Elapsed": 38,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "K": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 58,
+            "TeamName": "VNTU_Spherical_Frogs",
+            "University": "Vinnytsia National Technical University",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 347
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 135,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "I": {
+                    "Elapsed": 92,
+                    "Score": 1,
+                    "Penalty": 3
+                }
+            }
+        },
+        {
+            "Rank": 59,
+            "TeamName": "CLaplace",
+            "University": "University of Patras",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 355
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 270,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "G": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "I": {
+                    "Elapsed": 45,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "K": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 60,
+            "TeamName": "UzhNU_Copy_Paste_Engineers",
+            "University": "Uzhhorod National University",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 363
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 244,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "I": {
+                    "Elapsed": 59,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 61,
+            "TeamName": "UzhNU_IcedLatte",
+            "University": "Uzhhorod National University",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 398
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 256,
+                    "Score": 1,
+                    "Penalty": 6
+                },
+                "G": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 5
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "I": {
+                    "Elapsed": 22,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 62,
+            "TeamName": "TU-Varna",
+            "University": "Technical University of Varna",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 485
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 230,
+                    "Score": 1,
+                    "Penalty": 6
+                },
+                "I": {
+                    "Elapsed": 95,
+                    "Score": 1,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 63,
+            "TeamName": "Halloumi Overflow",
+            "University": "University of Cyprus",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 495
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 287,
+                    "Score": 1,
+                    "Penalty": 7
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "I": {
+                    "Elapsed": 48,
+                    "Score": 1,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 64,
+            "TeamName": "KhPI_Myyyyyyyyyy-ky-ta!",
+            "University": "National Technical University \"Kharkiv Polytechnic Institute\"",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 534
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 283,
+                    "Score": 1,
+                    "Penalty": 11
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 6
+                },
+                "I": {
+                    "Elapsed": 31,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 65,
+            "TeamName": "KhNU_AlcoKnights",
+            "University": "V.N. Karazin Kharkiv National University",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 547
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 156,
+                    "Score": 1,
+                    "Penalty": 5
+                },
+                "I": {
+                    "Elapsed": 251,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "K": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                }
+            }
+        },
+        {
+            "Rank": 66,
+            "TeamName": "NULP_useInt8",
+            "University": "Lviv Polytechnic National University",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 551
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 274,
+                    "Score": 1,
+                    "Penalty": 13
+                },
+                "G": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 5
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                },
+                "I": {
+                    "Elapsed": 17,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 67,
+            "TeamName": "KPI_Salo_Overflow",
+            "University": "National Technical University of Ukraine \"Kyiv Polytechnic Institute\"",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 558
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 290,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "I": {
+                    "Elapsed": 188,
+                    "Score": 1,
+                    "Penalty": 3
+                }
+            }
+        },
+        {
+            "Rank": 68,
+            "TeamName": "ZhSU_ByteForce",
+            "University": "Zhytomyr State University named after Ivan Franko",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 565
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 250,
+                    "Score": 1,
+                    "Penalty": 10
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "I": {
+                    "Elapsed": 75,
+                    "Score": 1,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 69,
+            "TeamName": "KhmNU_BinaryCossacks",
+            "University": "Khmelnytskyi National University",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 591
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 294,
+                    "Score": 1,
+                    "Penalty": 11
+                },
+                "I": {
+                    "Elapsed": 57,
+                    "Score": 1,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 70,
+            "TeamName": "Lucky3",
+            "University": "University of Novi Sad - Faculty of Sciences",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 627
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 284,
+                    "Score": 1,
+                    "Penalty": 7
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "I": {
+                    "Elapsed": 123,
+                    "Score": 1,
+                    "Penalty": 4
+                }
+            }
+        },
+        {
+            "Rank": 71,
+            "TeamName": "Bratva!",
+            "University": "University of Plovdiv",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 629
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 284,
+                    "Score": 1,
+                    "Penalty": 13
+                },
+                "I": {
+                    "Elapsed": 65,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "M": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 72,
+            "TeamName": "LUTE_waenjoyers",
+            "University": "Lviv University of Trade and Economics",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 30
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 12
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 5
+                },
+                "I": {
+                    "Elapsed": 30,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 72,
+            "TeamName": "shNUPius",
+            "University": "Neapolis University Pafos",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 30
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 9
+                },
+                "G": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 8
+                },
+                "I": {
+                    "Elapsed": 30,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "K": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 74,
+            "TeamName": "TechDudes",
+            "University": "University of Central Lancashire Cyprus",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 38
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 12
+                },
+                "I": {
+                    "Elapsed": 38,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 75,
+            "TeamName": "CompilerOfProblems",
+            "University": "Aristotle University of Thessaloniki",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 39
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 6
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                },
+                "I": {
+                    "Elapsed": 39,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "L": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 76,
+            "TeamName": "UzhNU_TenThousand",
+            "University": "Uzhhorod National University",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 40
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 4
+                },
+                "I": {
+                    "Elapsed": 40,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 77,
+            "TeamName": "KhNURE_ThinkAbout",
+            "University": "Kharkiv National University of Radio Electronics",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 41
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 11
+                },
+                "I": {
+                    "Elapsed": 41,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 78,
+            "TeamName": "KhPI_Soooooooooo-fi-ia!",
+            "University": "National Technical University \"Kharkiv Polytechnic Institute\"",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 42
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 22
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "I": {
+                    "Elapsed": 42,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "K": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 79,
+            "TeamName": "CHNU_PMIT_502",
+            "University": "Yuriy Fedkovych Chernivtsi National University",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 43
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 4
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "I": {
+                    "Elapsed": 43,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "K": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 80,
+            "TeamName": "O(No)",
+            "University": "University of Crete",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 45
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 10
+                },
+                "G": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 4
+                },
+                "I": {
+                    "Elapsed": 45,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 81,
+            "TeamName": "KSE_MEN",
+            "University": "Kyiv School of Economics",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 47
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                },
+                "I": {
+                    "Elapsed": 47,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 82,
+            "TeamName": "KPI_Steel_Balls",
+            "University": "National Technical University of Ukraine \"Kyiv Polytechnic Institute\"",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 64
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 6
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "I": {
+                    "Elapsed": 44,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "K": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                }
+            }
+        },
+        {
+            "Rank": 83,
+            "TeamName": "KNU_ggets",
+            "University": "Taras Shevchenko National University of Kyiv",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 71
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 8
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "I": {
+                    "Elapsed": 71,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 84,
+            "TeamName": "KNU_imagination_error",
+            "University": "Taras Shevchenko National University of Kyiv",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 76
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 4
+                },
+                "I": {
+                    "Elapsed": 56,
+                    "Score": 1,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 85,
+            "TeamName": "KhNURE_Pavel_Durov_hire_us_please",
+            "University": "Kharkiv National University of Radio Electronics",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 87
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "C": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "I": {
+                    "Elapsed": 67,
+                    "Score": 1,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 86,
+            "TeamName": "NUWEE_Archetype",
+            "University": "National University of Water and Environmental Engineering",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 89
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 8
+                },
+                "I": {
+                    "Elapsed": 69,
+                    "Score": 1,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 87,
+            "TeamName": "ETF Sarajevo",
+            "University": "University of Sarajevo",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 105
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 6
+                },
+                "I": {
+                    "Elapsed": 105,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 88,
+            "TeamName": "KNU_NoBinOp",
+            "University": "Taras Shevchenko National University of Kyiv",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 121
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 12
+                },
+                "I": {
+                    "Elapsed": 61,
+                    "Score": 1,
+                    "Penalty": 3
+                }
+            }
+        },
+        {
+            "Rank": 89,
+            "TeamName": "CommonThread",
+            "University": "University of Piraeus",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 135
+            },
+            "TaskResults": {
+                "I": {
+                    "Elapsed": 95,
+                    "Score": 1,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 90,
+            "TeamName": "BrokenShells",
+            "University": "University of Thessaly",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 143
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 5
+                },
+                "I": {
+                    "Elapsed": 103,
+                    "Score": 1,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 91,
+            "TeamName": "LNU_Gore_Dev’s",
+            "University": "Ivan Franko National University of Lviv",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 163
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 5
+                },
+                "I": {
+                    "Elapsed": 163,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 92,
+            "TeamName": "cBFK_NUBIP KH",
+            "University": "Boyarka College of Ecology and Natural Resources",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 172
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 12
+                },
+                "I": {
+                    "Elapsed": 132,
+                    "Score": 1,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 93,
+            "TeamName": "NULLEDGE",
+            "University": "Aristotle University of Thessaloniki",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 199
+            },
+            "TaskResults": {
+                "I": {
+                    "Elapsed": 179,
+                    "Score": 1,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 94,
+            "TeamName": "NUS_CodeCorsairs",
+            "University": "Admiral Makarov National University of Shipbuilding",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 201
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 141,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "I": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 95,
+            "TeamName": "DoDo",
+            "University": "University of Ioannina",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 219
+            },
+            "TaskResults": {
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "I": {
+                    "Elapsed": 219,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 96,
+            "TeamName": "TeamUP",
+            "University": "University of Patras",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 222
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 4
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                },
+                "I": {
+                    "Elapsed": 222,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 97,
+            "TeamName": "OPNU_KVAS",
+            "University": "Odessa Polytechnic State University",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 299
+            },
+            "TaskResults": {
+                "C": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 6
+                },
+                "I": {
+                    "Elapsed": 279,
+                    "Score": 1,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 98,
+            "TeamName": "[TUIASI] DPHD",
+            "University": "\"Gheorghe Asachi\" Technical University of Iași",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 312
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 12
+                },
+                "I": {
+                    "Elapsed": 212,
+                    "Score": 1,
+                    "Penalty": 5
+                }
+            }
+        },
+        {
+            "Rank": 99,
+            "TeamName": "KSE_PlumPie",
+            "University": "Kyiv School of Economics",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 325
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 6
+                },
+                "I": {
+                    "Elapsed": 285,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "K": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 100,
+            "TeamName": "VNTU_Hamsters",
+            "University": "Vinnytsia National Technical University",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 348
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 4
+                },
+                "I": {
+                    "Elapsed": 228,
+                    "Score": 1,
+                    "Penalty": 6
+                }
+            }
+        },
+        {
+            "Rank": 101,
+            "TeamName": "ADS",
+            "University": "University of Craiova",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 349
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 7
+                },
+                "I": {
+                    "Elapsed": 169,
+                    "Score": 1,
+                    "Penalty": 9
+                }
+            }
+        },
+        {
+            "Rank": 102,
+            "TeamName": "KPI_mmo",
+            "University": "National Technical University of Ukraine \"Kyiv Polytechnic Institute\"",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 381
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 4
+                },
+                "I": {
+                    "Elapsed": 281,
+                    "Score": 1,
+                    "Penalty": 5
+                }
+            }
+        },
+        {
+            "Rank": 103,
+            "TeamName": "7 x 7 = 49",
+            "University": "University of Nicosia",
+            "TotalResult": {
+                "Score": 0,
+                "Penalty": 0
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                },
+                "C": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "I": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 4
+                }
+            }
+        },
+        {
+            "Rank": 103,
+            "TeamName": "ASPIS",
+            "University": "University of Ioannina",
+            "TotalResult": {
+                "Score": 0,
+                "Penalty": 0
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "I": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 6
+                }
+            }
+        },
+        {
+            "Rank": 103,
+            "TeamName": "BKNUC_Barni",
+            "University": "Bohdan Khmelnytsky National University of Cherkasy",
+            "TotalResult": {
+                "Score": 0,
+                "Penalty": 0
+            },
+            "TaskResults": {
+                "I": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 8
+                }
+            }
+        },
+        {
+            "Rank": 103,
+            "TeamName": "Brute Force Squad",
+            "University": "Athens University of Economics and Business",
+            "TotalResult": {
+                "Score": 0,
+                "Penalty": 0
+            },
+            "TaskResults": {
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "I": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 4
+                }
+            }
+        },
+        {
+            "Rank": 103,
+            "TeamName": "CPNU_Engineers",
+            "University": "Chernihiv Polytechnic National University",
+            "TotalResult": {
+                "Score": 0,
+                "Penalty": 0
+            },
+            "TaskResults": {}
+        },
+        {
+            "Rank": 103,
+            "TeamName": "FRYERS",
+            "University": "Democritus University of Thrace",
+            "TotalResult": {
+                "Score": 0,
+                "Penalty": 0
+            },
+            "TaskResults": {}
+        },
+        {
+            "Rank": 103,
+            "TeamName": "KhNUE_HelloWorld",
+            "University": "Kharkiv National University of Economics",
+            "TotalResult": {
+                "Score": 0,
+                "Penalty": 0
+            },
+            "TaskResults": {
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 6
+                }
+            }
+        },
+        {
+            "Rank": 103,
+            "TeamName": "KhPI_polynoms",
+            "University": "National Technical University \"Kharkiv Polytechnic Institute\"",
+            "TotalResult": {
+                "Score": 0,
+                "Penalty": 0
+            },
+            "TaskResults": {
+                "C": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 103,
+            "TeamName": "LNU_v_pototsi",
+            "University": "Ivan Franko National University of Lviv",
+            "TotalResult": {
+                "Score": 0,
+                "Penalty": 0
+            },
+            "TaskResults": {
+                "I": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 8
+                }
+            }
+        },
+        {
+            "Rank": 103,
+            "TeamName": "O(1) In A Million",
+            "University": "University of Macedonia",
+            "TotalResult": {
+                "Score": 0,
+                "Penalty": 0
+            },
+            "TaskResults": {
+                "I": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 12
+                }
+            }
+        },
+        {
+            "Rank": 103,
+            "TeamName": "PSTU_26-27",
+            "University": "Pryazovskyi State Technical University",
+            "TotalResult": {
+                "Score": 0,
+                "Penalty": 0
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "C": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "G": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 103,
+            "TeamName": "RAW GEMS",
+            "University": "Harokopio University of Athens",
+            "TotalResult": {
+                "Score": 0,
+                "Penalty": 0
+            },
+            "TaskResults": {
+                "I": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "L": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 103,
+            "TeamName": "Skyrianoi",
+            "University": "University of Patras",
+            "TotalResult": {
+                "Score": 0,
+                "Penalty": 0
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "I": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                }
+            }
+        },
+        {
+            "Rank": 103,
+            "TeamName": "UCU_SSD",
+            "University": "Ukrainian Catholic University",
+            "TotalResult": {
+                "Score": 0,
+                "Penalty": 0
+            },
+            "TaskResults": {}
+        },
+        {
+            "Rank": 103,
+            "TeamName": "UniWArriors",
+            "University": "University of West Attica",
+            "TotalResult": {
+                "Score": 0,
+                "Penalty": 0
+            },
+            "TaskResults": {
+                "K": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 5
+                }
+            }
+        },
+        {
+            "Rank": 103,
+            "TeamName": "VNTU_red_stars",
+            "University": "Vinnytsia National Technical University",
+            "TotalResult": {
+                "Score": 0,
+                "Penalty": 0
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 5
+                },
+                "I": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 103,
+            "TeamName": "cKhmPC_Evelins",
+            "University": "Khmelnitsky Polytechnic College",
+            "TotalResult": {
+                "Score": 0,
+                "Penalty": 0
+            },
+            "TaskResults": {
+                "I": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 8
+                }
+            }
+        }
+    ]
+}

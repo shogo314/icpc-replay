@@ -1,0 +1,5093 @@
+{
+    "ContestData": {
+        "UnitTime": "second",
+        "Penalty": 1200,
+        "Duration": 18000,
+        "TaskInfo": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F",
+            "G",
+            "H",
+            "I",
+            "J",
+            "K",
+            "L",
+            "M"
+        ]
+    },
+    "StandingsData": [
+        {
+            "Rank": 1,
+            "TeamName": "BasketBobr",
+            "University": "HSE U",
+            "TotalResult": {
+                "Score": 12,
+                "Penalty": 84162
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 2057,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 614,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 1677,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "D": {
+                    "Elapsed": 6897,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "E": {
+                    "Elapsed": 961,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "F": {
+                    "Elapsed": 6271,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "G": {
+                    "Elapsed": 16969,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "H": {
+                    "Elapsed": 4409,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "I": {
+                    "Elapsed": 8597,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "J": {
+                    "Elapsed": 3051,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "K": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 26
+                },
+                "L": {
+                    "Elapsed": 17381,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "M": {
+                    "Elapsed": 10478,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 2,
+            "TeamName": "Colasaurus",
+            "University": "Moscow IPT",
+            "TotalResult": {
+                "Score": 11,
+                "Penalty": 101978
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 5408,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "B": {
+                    "Elapsed": 645,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 1884,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "D": {
+                    "Elapsed": 13881,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "E": {
+                    "Elapsed": 3024,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "F": {
+                    "Elapsed": 15237,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "G": {
+                    "Elapsed": 15864,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "H": {
+                    "Elapsed": 2433,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "J": {
+                    "Elapsed": 6986,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "K": {
+                    "Elapsed": 14715,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "L": {
+                    "Elapsed": 11101,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "M": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 11
+                }
+            }
+        },
+        {
+            "Rank": 3,
+            "TeamName": "labubu with matcha",
+            "University": "HSE U",
+            "TotalResult": {
+                "Score": 10,
+                "Penalty": 110782
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 3401,
+                    "Score": 1,
+                    "Penalty": 5
+                },
+                "B": {
+                    "Elapsed": 1084,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 4187,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "D": {
+                    "Elapsed": 14928,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "E": {
+                    "Elapsed": 6995,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "F": {
+                    "Elapsed": 12158,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "H": {
+                    "Elapsed": 4700,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "I": {
+                    "Elapsed": 17863,
+                    "Score": 1,
+                    "Penalty": 6
+                },
+                "J": {
+                    "Elapsed": 7472,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "M": {
+                    "Elapsed": 12794,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 4,
+            "TeamName": "Sussy Muffin",
+            "University": "Moscow Synergy U",
+            "TotalResult": {
+                "Score": 9,
+                "Penalty": 58254
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 1807,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 1653,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 2720,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "D": {
+                    "Elapsed": 10194,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "E": {
+                    "Elapsed": 3777,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "F": {
+                    "Elapsed": 8078,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "H": {
+                    "Elapsed": 2182,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "I": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 5
+                },
+                "J": {
+                    "Elapsed": 1341,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "M": {
+                    "Elapsed": 15702,
+                    "Score": 1,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 5,
+            "TeamName": "value discuss",
+            "University": "HSE U",
+            "TotalResult": {
+                "Score": 9,
+                "Penalty": 64819
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 693,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 1317,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 1777,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "D": {
+                    "Elapsed": 13262,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "E": {
+                    "Elapsed": 6676,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "F": {
+                    "Elapsed": 11432,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "H": {
+                    "Elapsed": 3029,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "I": {
+                    "Elapsed": 13123,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "J": {
+                    "Elapsed": 2710,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "L": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 32
+                },
+                "M": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 24
+                }
+            }
+        },
+        {
+            "Rank": 6,
+            "TeamName": "Og kustiki absolute prime",
+            "University": "HSE U",
+            "TotalResult": {
+                "Score": 9,
+                "Penalty": 75057
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 2362,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 805,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 5573,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "D": {
+                    "Elapsed": 16913,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "E": {
+                    "Elapsed": 6075,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "F": {
+                    "Elapsed": 11028,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "H": {
+                    "Elapsed": 2868,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "J": {
+                    "Elapsed": 3758,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "L": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "M": {
+                    "Elapsed": 16075,
+                    "Score": 1,
+                    "Penalty": 4
+                }
+            }
+        },
+        {
+            "Rank": 7,
+            "TeamName": "Ctrl+XD",
+            "University": "Moscow IPT",
+            "TotalResult": {
+                "Score": 9,
+                "Penalty": 76039
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 2177,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "B": {
+                    "Elapsed": 1644,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 4775,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "D": {
+                    "Elapsed": 8670,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "E": {
+                    "Elapsed": 3129,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "F": {
+                    "Elapsed": 12719,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "H": {
+                    "Elapsed": 3783,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "J": {
+                    "Elapsed": 5736,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "M": {
+                    "Elapsed": 17806,
+                    "Score": 1,
+                    "Penalty": 7
+                }
+            }
+        },
+        {
+            "Rank": 8,
+            "TeamName": "Philosophical life",
+            "University": "HSE U",
+            "TotalResult": {
+                "Score": 9,
+                "Penalty": 76093
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 6354,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 1850,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 3984,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "D": {
+                    "Elapsed": 17408,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "E": {
+                    "Elapsed": 4874,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "F": {
+                    "Elapsed": 10039,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "H": {
+                    "Elapsed": 5599,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "I": {
+                    "Elapsed": 16133,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "J": {
+                    "Elapsed": 1452,
+                    "Score": 1,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 9,
+            "TeamName": "On pashet, ya krasivaya",
+            "University": "Moscow IPT",
+            "TotalResult": {
+                "Score": 9,
+                "Penalty": 76858
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 2578,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 1781,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 4498,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "D": {
+                    "Elapsed": 12969,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "E": {
+                    "Elapsed": 5678,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "F": {
+                    "Elapsed": 11060,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "H": {
+                    "Elapsed": 7078,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "J": {
+                    "Elapsed": 5276,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "L": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 6
+                },
+                "M": {
+                    "Elapsed": 16340,
+                    "Score": 1,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 10,
+            "TeamName": "idk",
+            "University": "HSE U",
+            "TotalResult": {
+                "Score": 9,
+                "Penalty": 79454
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 3961,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 1122,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 2726,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "D": {
+                    "Elapsed": 16503,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "E": {
+                    "Elapsed": 4531,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "F": {
+                    "Elapsed": 17200,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "H": {
+                    "Elapsed": 2389,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "J": {
+                    "Elapsed": 3393,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "L": {
+                    "Elapsed": 12029,
+                    "Score": 1,
+                    "Penalty": 4
+                }
+            }
+        },
+        {
+            "Rank": 11,
+            "TeamName": "K U P I T b: TUBE&TURJ ARBOZ",
+            "University": "HSE U",
+            "TotalResult": {
+                "Score": 9,
+                "Penalty": 79716
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 8209,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "B": {
+                    "Elapsed": 686,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "C": {
+                    "Elapsed": 2949,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "D": {
+                    "Elapsed": 6819,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "E": {
+                    "Elapsed": 3632,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "F": {
+                    "Elapsed": 12007,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "H": {
+                    "Elapsed": 6150,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "J": {
+                    "Elapsed": 7442,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "L": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 6
+                },
+                "M": {
+                    "Elapsed": 16222,
+                    "Score": 1,
+                    "Penalty": 3
+                }
+            }
+        },
+        {
+            "Rank": 12,
+            "TeamName": "DDOS PIZZA",
+            "University": "HSE U",
+            "TotalResult": {
+                "Score": 9,
+                "Penalty": 127842
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 8512,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "B": {
+                    "Elapsed": 576,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 3309,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "D": {
+                    "Elapsed": 15313,
+                    "Score": 1,
+                    "Penalty": 7
+                },
+                "E": {
+                    "Elapsed": 12489,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "F": {
+                    "Elapsed": 17581,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "H": {
+                    "Elapsed": 3187,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "J": {
+                    "Elapsed": 11561,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "M": {
+                    "Elapsed": 16914,
+                    "Score": 1,
+                    "Penalty": 17
+                }
+            }
+        },
+        {
+            "Rank": 13,
+            "TeamName": "kaku shirami",
+            "University": "NRNU MEPhI",
+            "TotalResult": {
+                "Score": 8,
+                "Penalty": 56536
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 4765,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "B": {
+                    "Elapsed": 1583,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "C": {
+                    "Elapsed": 2363,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "D": {
+                    "Elapsed": 12562,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "E": {
+                    "Elapsed": 4604,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "F": {
+                    "Elapsed": 8316,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "H": {
+                    "Elapsed": 2199,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "J": {
+                    "Elapsed": 5744,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "M": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 28
+                }
+            }
+        },
+        {
+            "Rank": 14,
+            "TeamName": "Antihype Behavior",
+            "University": "Moscow IPT",
+            "TotalResult": {
+                "Score": 8,
+                "Penalty": 62672
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 2215,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "B": {
+                    "Elapsed": 690,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 3419,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                },
+                "E": {
+                    "Elapsed": 8730,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "F": {
+                    "Elapsed": 15459,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "H": {
+                    "Elapsed": 4307,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "J": {
+                    "Elapsed": 8316,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "L": {
+                    "Elapsed": 13536,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 15,
+            "TeamName": "Durov",
+            "University": "Moscow IPT",
+            "TotalResult": {
+                "Score": 8,
+                "Penalty": 66732
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 4354,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "B": {
+                    "Elapsed": 1777,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 2246,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "D": {
+                    "Elapsed": 14871,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "E": {
+                    "Elapsed": 6839,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "F": {
+                    "Elapsed": 12592,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "H": {
+                    "Elapsed": 6902,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "J": {
+                    "Elapsed": 7551,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "M": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 4
+                }
+            }
+        },
+        {
+            "Rank": 16,
+            "TeamName": "discord.ru",
+            "University": "Moscow IPT",
+            "TotalResult": {
+                "Score": 8,
+                "Penalty": 72384
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 3162,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 632,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 4207,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "D": {
+                    "Elapsed": 14276,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "E": {
+                    "Elapsed": 14936,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "F": {
+                    "Elapsed": 15385,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "H": {
+                    "Elapsed": 2163,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "J": {
+                    "Elapsed": 5623,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "M": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 14
+                }
+            }
+        },
+        {
+            "Rank": 17,
+            "TeamName": "Tri Bogatirya",
+            "University": "Moscow IPT",
+            "TotalResult": {
+                "Score": 8,
+                "Penalty": 81557
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 5322,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "B": {
+                    "Elapsed": 1745,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 6017,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 4
+                },
+                "E": {
+                    "Elapsed": 11141,
+                    "Score": 1,
+                    "Penalty": 7
+                },
+                "F": {
+                    "Elapsed": 17861,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "H": {
+                    "Elapsed": 3676,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "I": {
+                    "Elapsed": 11951,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "J": {
+                    "Elapsed": 2244,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 18,
+            "TeamName": "Determination",
+            "University": "Moscow IPT",
+            "TotalResult": {
+                "Score": 7,
+                "Penalty": 52209
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 3217,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 1213,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 4420,
+                    "Score": 1,
+                    "Penalty": 5
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 4
+                },
+                "E": {
+                    "Elapsed": 7754,
+                    "Score": 1,
+                    "Penalty": 6
+                },
+                "H": {
+                    "Elapsed": 3984,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "J": {
+                    "Elapsed": 6943,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "M": {
+                    "Elapsed": 6678,
+                    "Score": 1,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 19,
+            "TeamName": "staff only",
+            "University": "Moscow IPT",
+            "TotalResult": {
+                "Score": 7,
+                "Penalty": 56590
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 5350,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 1535,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 4437,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 4
+                },
+                "E": {
+                    "Elapsed": 10180,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "F": {
+                    "Elapsed": 17421,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "H": {
+                    "Elapsed": 4601,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "J": {
+                    "Elapsed": 7066,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 20,
+            "TeamName": "kuda my lezem",
+            "University": "HSE U",
+            "TotalResult": {
+                "Score": 7,
+                "Penalty": 58859
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 7495,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "B": {
+                    "Elapsed": 1616,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 7349,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "E": {
+                    "Elapsed": 5528,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "F": {
+                    "Elapsed": 16279,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "H": {
+                    "Elapsed": 4953,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "J": {
+                    "Elapsed": 3639,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "M": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 6
+                }
+            }
+        },
+        {
+            "Rank": 21,
+            "TeamName": "Biba, Boba and Aboba",
+            "University": "Moscow IPT",
+            "TotalResult": {
+                "Score": 7,
+                "Penalty": 60248
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 10109,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "B": {
+                    "Elapsed": 1364,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 4742,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "E": {
+                    "Elapsed": 8527,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "F": {
+                    "Elapsed": 5872,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "H": {
+                    "Elapsed": 6091,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "J": {
+                    "Elapsed": 13943,
+                    "Score": 1,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 22,
+            "TeamName": "Disagree",
+            "University": "Central U",
+            "TotalResult": {
+                "Score": 7,
+                "Penalty": 61535
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 2404,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "B": {
+                    "Elapsed": 1167,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 4788,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "E": {
+                    "Elapsed": 8481,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "F": {
+                    "Elapsed": 15499,
+                    "Score": 1,
+                    "Penalty": 6
+                },
+                "H": {
+                    "Elapsed": 5691,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "J": {
+                    "Elapsed": 7905,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "M": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 24
+                }
+            }
+        },
+        {
+            "Rank": 23,
+            "TeamName": "Meow for Anna Shcherbakova",
+            "University": "HSE U",
+            "TotalResult": {
+                "Score": 7,
+                "Penalty": 61892
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 4114,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 1419,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 5528,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "E": {
+                    "Elapsed": 12345,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "F": {
+                    "Elapsed": 17753,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "H": {
+                    "Elapsed": 7481,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "J": {
+                    "Elapsed": 8452,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 24,
+            "TeamName": "DeepPusteek",
+            "University": "HSE U",
+            "TotalResult": {
+                "Score": 7,
+                "Penalty": 68490
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 3454,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "B": {
+                    "Elapsed": 2141,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 4197,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "E": {
+                    "Elapsed": 17865,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "F": {
+                    "Elapsed": 14056,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "H": {
+                    "Elapsed": 4212,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "J": {
+                    "Elapsed": 8165,
+                    "Score": 1,
+                    "Penalty": 3
+                }
+            }
+        },
+        {
+            "Rank": 25,
+            "TeamName": "Failed Contest Submission",
+            "University": "Central U",
+            "TotalResult": {
+                "Score": 7,
+                "Penalty": 72614
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 1954,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "B": {
+                    "Elapsed": 2217,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 11726,
+                    "Score": 1,
+                    "Penalty": 5
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 13
+                },
+                "E": {
+                    "Elapsed": 9879,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "H": {
+                    "Elapsed": 8581,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "J": {
+                    "Elapsed": 8133,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "M": {
+                    "Elapsed": 15724,
+                    "Score": 1,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 26,
+            "TeamName": "Highway to Hell(o World)!",
+            "University": "HSE U",
+            "TotalResult": {
+                "Score": 7,
+                "Penalty": 80729
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 12951,
+                    "Score": 1,
+                    "Penalty": 5
+                },
+                "B": {
+                    "Elapsed": 6706,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "C": {
+                    "Elapsed": 7020,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "D": {
+                    "Elapsed": 17614,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "E": {
+                    "Elapsed": 13144,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "F": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "H": {
+                    "Elapsed": 4008,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "J": {
+                    "Elapsed": 2486,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 27,
+            "TeamName": "Shift Happens",
+            "University": "Moscow TU of CI",
+            "TotalResult": {
+                "Score": 7,
+                "Penalty": 82380
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 12779,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "B": {
+                    "Elapsed": 998,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 10706,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "E": {
+                    "Elapsed": 7302,
+                    "Score": 1,
+                    "Penalty": 6
+                },
+                "F": {
+                    "Elapsed": 16691,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "H": {
+                    "Elapsed": 9338,
+                    "Score": 1,
+                    "Penalty": 5
+                },
+                "J": {
+                    "Elapsed": 8966,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 28,
+            "TeamName": "mog department",
+            "University": "HSE U",
+            "TotalResult": {
+                "Score": 7,
+                "Penalty": 84127
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 3560,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "B": {
+                    "Elapsed": 700,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 4943,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 7
+                },
+                "E": {
+                    "Elapsed": 14816,
+                    "Score": 1,
+                    "Penalty": 11
+                },
+                "F": {
+                    "Elapsed": 16555,
+                    "Score": 1,
+                    "Penalty": 11
+                },
+                "H": {
+                    "Elapsed": 4348,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "J": {
+                    "Elapsed": 6805,
+                    "Score": 1,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 29,
+            "TeamName": "Two Vanillas One Chocolate",
+            "University": "RTU MIREA",
+            "TotalResult": {
+                "Score": 7,
+                "Penalty": 88397
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 6585,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 13758,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "C": {
+                    "Elapsed": 3498,
+                    "Score": 1,
+                    "Penalty": 6
+                },
+                "D": {
+                    "Elapsed": 17417,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "E": {
+                    "Elapsed": 11203,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "F": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "H": {
+                    "Elapsed": 5444,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "J": {
+                    "Elapsed": 10092,
+                    "Score": 1,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 30,
+            "TeamName": "No Future",
+            "University": "Moscow Polytechnic University",
+            "TotalResult": {
+                "Score": 6,
+                "Penalty": 34281
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 1558,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 1831,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 6534,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 5
+                },
+                "E": {
+                    "Elapsed": 5015,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "H": {
+                    "Elapsed": 10093,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "J": {
+                    "Elapsed": 8050,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "M": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                }
+            }
+        },
+        {
+            "Rank": 31,
+            "TeamName": "Peripheral Community College",
+            "University": "Central U",
+            "TotalResult": {
+                "Score": 6,
+                "Penalty": 39173
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 2813,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 1921,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "C": {
+                    "Elapsed": 2194,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "E": {
+                    "Elapsed": 10931,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "F": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 5
+                },
+                "H": {
+                    "Elapsed": 3558,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "J": {
+                    "Elapsed": 8156,
+                    "Score": 1,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 32,
+            "TeamName": "11b/179",
+            "University": "HSE U",
+            "TotalResult": {
+                "Score": 6,
+                "Penalty": 40556
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 6409,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "B": {
+                    "Elapsed": 983,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 9165,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 5
+                },
+                "E": {
+                    "Elapsed": 7643,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "H": {
+                    "Elapsed": 5339,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "J": {
+                    "Elapsed": 3817,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "M": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 32
+                }
+            }
+        },
+        {
+            "Rank": 33,
+            "TeamName": "stars and bars",
+            "University": "Moscow IPT",
+            "TotalResult": {
+                "Score": 6,
+                "Penalty": 41358
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 3359,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 1958,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "C": {
+                    "Elapsed": 6581,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "E": {
+                    "Elapsed": 10545,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "F": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                },
+                "H": {
+                    "Elapsed": 5245,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "J": {
+                    "Elapsed": 8870,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 34,
+            "TeamName": "Sakury vetka",
+            "University": "HSE U",
+            "TotalResult": {
+                "Score": 6,
+                "Penalty": 42859
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 6171,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 1095,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 3413,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "E": {
+                    "Elapsed": 14278,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "F": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 5
+                },
+                "H": {
+                    "Elapsed": 2727,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "J": {
+                    "Elapsed": 5575,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "M": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 24
+                }
+            }
+        },
+        {
+            "Rank": 35,
+            "TeamName": "Fiksiki",
+            "University": "NUST MISIS",
+            "TotalResult": {
+                "Score": 6,
+                "Penalty": 43986
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 5418,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "B": {
+                    "Elapsed": 919,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 4515,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 5
+                },
+                "E": {
+                    "Elapsed": 6800,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "H": {
+                    "Elapsed": 7581,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "J": {
+                    "Elapsed": 10353,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "M": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                }
+            }
+        },
+        {
+            "Rank": 36,
+            "TeamName": "Mr.Tennis",
+            "University": "HSE U",
+            "TotalResult": {
+                "Score": 6,
+                "Penalty": 44898
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 3175,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "B": {
+                    "Elapsed": 817,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 5025,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "E": {
+                    "Elapsed": 14169,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "H": {
+                    "Elapsed": 7126,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "J": {
+                    "Elapsed": 7386,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 37,
+            "TeamName": "Flowmaster",
+            "University": "Moscow IPT",
+            "TotalResult": {
+                "Score": 6,
+                "Penalty": 47586
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 1105,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 1988,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 7689,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 8
+                },
+                "E": {
+                    "Elapsed": 13528,
+                    "Score": 1,
+                    "Penalty": 5
+                },
+                "F": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "H": {
+                    "Elapsed": 5522,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "J": {
+                    "Elapsed": 6954,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "M": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 38,
+            "TeamName": "new era",
+            "University": "HSE U",
+            "TotalResult": {
+                "Score": 6,
+                "Penalty": 47950
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 6161,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 1130,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 3264,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "E": {
+                    "Elapsed": 15909,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "F": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 7
+                },
+                "H": {
+                    "Elapsed": 10878,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "J": {
+                    "Elapsed": 4608,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 39,
+            "TeamName": "MK-37",
+            "University": "Moscow IPT",
+            "TotalResult": {
+                "Score": 6,
+                "Penalty": 48618
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 2488,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 707,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 6780,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "E": {
+                    "Elapsed": 13324,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "H": {
+                    "Elapsed": 7316,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "J": {
+                    "Elapsed": 12003,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 40,
+            "TeamName": "Nowkie Top",
+            "University": "HSE U",
+            "TotalResult": {
+                "Score": 6,
+                "Penalty": 48803
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 4214,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "B": {
+                    "Elapsed": 2180,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 4037,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "E": {
+                    "Elapsed": 16330,
+                    "Score": 1,
+                    "Penalty": 5
+                },
+                "H": {
+                    "Elapsed": 5229,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "J": {
+                    "Elapsed": 7213,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 41,
+            "TeamName": "merch request",
+            "University": "Moscow TU of CI",
+            "TotalResult": {
+                "Score": 6,
+                "Penalty": 49243
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 7876,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "B": {
+                    "Elapsed": 1457,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 5012,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "E": {
+                    "Elapsed": 16152,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "H": {
+                    "Elapsed": 3041,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "J": {
+                    "Elapsed": 10905,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 42,
+            "TeamName": "SHLYOP is pure berry",
+            "University": "Moscow IPT",
+            "TotalResult": {
+                "Score": 6,
+                "Penalty": 49744
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 10224,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "B": {
+                    "Elapsed": 1031,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 5845,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 4
+                },
+                "E": {
+                    "Elapsed": 12360,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "F": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 4
+                },
+                "H": {
+                    "Elapsed": 5583,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "J": {
+                    "Elapsed": 8701,
+                    "Score": 1,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 43,
+            "TeamName": "Nailmasters",
+            "University": "Moscow SU",
+            "TotalResult": {
+                "Score": 6,
+                "Penalty": 49900
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 11466,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "B": {
+                    "Elapsed": 1744,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 3742,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "D": {
+                    "Elapsed": 8242,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "E": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "H": {
+                    "Elapsed": 974,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "J": {
+                    "Elapsed": 14132,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "M": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 4
+                }
+            }
+        },
+        {
+            "Rank": 44,
+            "TeamName": "Penetration testing",
+            "University": "Moscow IPT",
+            "TotalResult": {
+                "Score": 6,
+                "Penalty": 49988
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 8418,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "B": {
+                    "Elapsed": 1039,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 6372,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "D": {
+                    "Elapsed": 14977,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "E": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 4
+                },
+                "H": {
+                    "Elapsed": 2633,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "J": {
+                    "Elapsed": 6949,
+                    "Score": 1,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 45,
+            "TeamName": "chupiki",
+            "University": "HSE U",
+            "TotalResult": {
+                "Score": 6,
+                "Penalty": 51349
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 3072,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 3551,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 4506,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                },
+                "E": {
+                    "Elapsed": 16138,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "F": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 5
+                },
+                "H": {
+                    "Elapsed": 4214,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "J": {
+                    "Elapsed": 7868,
+                    "Score": 1,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 45,
+            "TeamName": "AESC MSU",
+            "University": "Moscow SU",
+            "TotalResult": {
+                "Score": 6,
+                "Penalty": 51334
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 8530,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "B": {
+                    "Elapsed": 2735,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 2551,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 4
+                },
+                "E": {
+                    "Elapsed": 13544,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "H": {
+                    "Elapsed": 4029,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "J": {
+                    "Elapsed": 5545,
+                    "Score": 1,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 47,
+            "TeamName": "Five Flights to Jeffrey's",
+            "University": "HSE U",
+            "TotalResult": {
+                "Score": 6,
+                "Penalty": 54695
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 5349,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "B": {
+                    "Elapsed": 683,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "C": {
+                    "Elapsed": 2697,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 8
+                },
+                "E": {
+                    "Elapsed": 8531,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "H": {
+                    "Elapsed": 8482,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "J": {
+                    "Elapsed": 15753,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "M": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 12
+                }
+            }
+        },
+        {
+            "Rank": 48,
+            "TeamName": "stellar LLaMa",
+            "University": "HSE U",
+            "TotalResult": {
+                "Score": 6,
+                "Penalty": 56196
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 6865,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "B": {
+                    "Elapsed": 2083,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 7568,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 5
+                },
+                "E": {
+                    "Elapsed": 10086,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "H": {
+                    "Elapsed": 5136,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "J": {
+                    "Elapsed": 12458,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 49,
+            "TeamName": "Fridays in Jeffrey's",
+            "University": "HSE U",
+            "TotalResult": {
+                "Score": 6,
+                "Penalty": 57016
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 13333,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 835,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 12195,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                },
+                "E": {
+                    "Elapsed": 6117,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "H": {
+                    "Elapsed": 4754,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "J": {
+                    "Elapsed": 11382,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "M": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 50,
+            "TeamName": "TblKWA",
+            "University": "HSE U",
+            "TotalResult": {
+                "Score": 6,
+                "Penalty": 58405
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 7064,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "B": {
+                    "Elapsed": 1475,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 5268,
+                    "Score": 1,
+                    "Penalty": 7
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "E": {
+                    "Elapsed": 15413,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "H": {
+                    "Elapsed": 3589,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "J": {
+                    "Elapsed": 11196,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "M": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 28
+                }
+            }
+        },
+        {
+            "Rank": 51,
+            "TeamName": "Just participants",
+            "University": "Moscow IPT",
+            "TotalResult": {
+                "Score": 6,
+                "Penalty": 59515
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 13234,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 1804,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 12347,
+                    "Score": 1,
+                    "Penalty": 9
+                },
+                "E": {
+                    "Elapsed": 3387,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "H": {
+                    "Elapsed": 6270,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "J": {
+                    "Elapsed": 8073,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "M": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                }
+            }
+        },
+        {
+            "Rank": 52,
+            "TeamName": "KGB",
+            "University": "Moscow SU",
+            "TotalResult": {
+                "Score": 6,
+                "Penalty": 63761
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 7102,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 2628,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 1869,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 4
+                },
+                "E": {
+                    "Elapsed": 10496,
+                    "Score": 1,
+                    "Penalty": 7
+                },
+                "H": {
+                    "Elapsed": 5013,
+                    "Score": 1,
+                    "Penalty": 8
+                },
+                "J": {
+                    "Elapsed": 13853,
+                    "Score": 1,
+                    "Penalty": 3
+                }
+            }
+        },
+        {
+            "Rank": 53,
+            "TeamName": "HSExDESTROYERS",
+            "University": "HSE U",
+            "TotalResult": {
+                "Score": 6,
+                "Penalty": 64156
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 5117,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "B": {
+                    "Elapsed": 2988,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 7274,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "E": {
+                    "Elapsed": 17286,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "F": {
+                    "Elapsed": 13501,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "H": {
+                    "Elapsed": 8390,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "J": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "M": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 54,
+            "TeamName": "pipirsdrip",
+            "University": "HSE U",
+            "TotalResult": {
+                "Score": 6,
+                "Penalty": 81985
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 11848,
+                    "Score": 1,
+                    "Penalty": 6
+                },
+                "B": {
+                    "Elapsed": 2536,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "C": {
+                    "Elapsed": 3310,
+                    "Score": 1,
+                    "Penalty": 5
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "E": {
+                    "Elapsed": 13762,
+                    "Score": 1,
+                    "Penalty": 11
+                },
+                "H": {
+                    "Elapsed": 8070,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "J": {
+                    "Elapsed": 8859,
+                    "Score": 1,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 55,
+            "TeamName": ":whale:",
+            "University": "HSE U",
+            "TotalResult": {
+                "Score": 6,
+                "Penalty": 86336
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 17110,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 767,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 15042,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "E": {
+                    "Elapsed": 11759,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "H": {
+                    "Elapsed": 13416,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "J": {
+                    "Elapsed": 16242,
+                    "Score": 1,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 56,
+            "TeamName": "Sugar Honey Ice Tea",
+            "University": "Moscow Synergy U",
+            "TotalResult": {
+                "Score": 6,
+                "Penalty": 93056
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 12563,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 1745,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 13767,
+                    "Score": 1,
+                    "Penalty": 13
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "E": {
+                    "Elapsed": 10083,
+                    "Score": 1,
+                    "Penalty": 10
+                },
+                "H": {
+                    "Elapsed": 6189,
+                    "Score": 1,
+                    "Penalty": 5
+                },
+                "J": {
+                    "Elapsed": 15109,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 57,
+            "TeamName": "Magic Trio: Showdown",
+            "University": "HSE U",
+            "TotalResult": {
+                "Score": 5,
+                "Penalty": 42980
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 6145,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "B": {
+                    "Elapsed": 1994,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 8303,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "E": {
+                    "Elapsed": 11746,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "H": {
+                    "Elapsed": 1592,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "J": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 14
+                }
+            }
+        },
+        {
+            "Rank": 58,
+            "TeamName": "fft-hft-wtf ",
+            "University": "Financial U",
+            "TotalResult": {
+                "Score": 5,
+                "Penalty": 43866
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 9361,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "B": {
+                    "Elapsed": 2302,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 7402,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "H": {
+                    "Elapsed": 4477,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "J": {
+                    "Elapsed": 10724,
+                    "Score": 1,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 59,
+            "TeamName": "Despicable WA2",
+            "University": "Moscow SU",
+            "TotalResult": {
+                "Score": 5,
+                "Penalty": 44050
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 7256,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "B": {
+                    "Elapsed": 1497,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 5028,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "E": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 5
+                },
+                "H": {
+                    "Elapsed": 4718,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "J": {
+                    "Elapsed": 15951,
+                    "Score": 1,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 60,
+            "TeamName": "ZeroShot",
+            "University": "SkolTechy",
+            "TotalResult": {
+                "Score": 5,
+                "Penalty": 46298
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 7403,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "B": {
+                    "Elapsed": 2713,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "C": {
+                    "Elapsed": 4969,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "H": {
+                    "Elapsed": 9166,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "J": {
+                    "Elapsed": 12447,
+                    "Score": 1,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 61,
+            "TeamName": "ne hodite na boloto po utram",
+            "University": "Moscow SU",
+            "TotalResult": {
+                "Score": 5,
+                "Penalty": 49081
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 16149,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "B": {
+                    "Elapsed": 1830,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 8252,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "H": {
+                    "Elapsed": 5951,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "J": {
+                    "Elapsed": 12099,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 62,
+            "TeamName": "I see PC",
+            "University": "HSE U",
+            "TotalResult": {
+                "Score": 5,
+                "Penalty": 49829
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 2337,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "B": {
+                    "Elapsed": 3986,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 7440,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "E": {
+                    "Elapsed": 10141,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "H": {
+                    "Elapsed": 10325,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "J": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 4
+                },
+                "M": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 17
+                }
+            }
+        },
+        {
+            "Rank": 63,
+            "TeamName": "Sneaky Random In The Pocket",
+            "University": "NRNU MEPhI",
+            "TotalResult": {
+                "Score": 5,
+                "Penalty": 50062
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 1949,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 645,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 10319,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                },
+                "H": {
+                    "Elapsed": 7942,
+                    "Score": 1,
+                    "Penalty": 5
+                },
+                "J": {
+                    "Elapsed": 16007,
+                    "Score": 1,
+                    "Penalty": 3
+                }
+            }
+        },
+        {
+            "Rank": 64,
+            "TeamName": "Collatz za logloglogn",
+            "University": "BMSTU",
+            "TotalResult": {
+                "Score": 5,
+                "Penalty": 53554
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 5703,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "B": {
+                    "Elapsed": 1591,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 7590,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "H": {
+                    "Elapsed": 11983,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "J": {
+                    "Elapsed": 15887,
+                    "Score": 1,
+                    "Penalty": 4
+                }
+            }
+        },
+        {
+            "Rank": 65,
+            "TeamName": "NoNameIdeas",
+            "University": "Moscow SU",
+            "TotalResult": {
+                "Score": 5,
+                "Penalty": 54499
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 16230,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "B": {
+                    "Elapsed": 2135,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 3870,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "E": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "H": {
+                    "Elapsed": 9439,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "J": {
+                    "Elapsed": 15625,
+                    "Score": 1,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 66,
+            "TeamName": "Naturals",
+            "University": "Central U",
+            "TotalResult": {
+                "Score": 5,
+                "Penalty": 60148
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 4216,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "B": {
+                    "Elapsed": 1501,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "C": {
+                    "Elapsed": 13990,
+                    "Score": 1,
+                    "Penalty": 5
+                },
+                "E": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "H": {
+                    "Elapsed": 7691,
+                    "Score": 1,
+                    "Penalty": 5
+                },
+                "J": {
+                    "Elapsed": 15950,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 67,
+            "TeamName": "Off by 67",
+            "University": "NUST MISIS",
+            "TotalResult": {
+                "Score": 5,
+                "Penalty": 68758
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 13030,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 3964,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 13796,
+                    "Score": 1,
+                    "Penalty": 5
+                },
+                "D": {
+                    "Elapsed": 10631,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "H": {
+                    "Elapsed": 16537,
+                    "Score": 1,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 68,
+            "TeamName": "MAI #7",
+            "University": "Moscow AI",
+            "TotalResult": {
+                "Score": 5,
+                "Penalty": 75982
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 16325,
+                    "Score": 1,
+                    "Penalty": 12
+                },
+                "B": {
+                    "Elapsed": 2770,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 13813,
+                    "Score": 1,
+                    "Penalty": 10
+                },
+                "H": {
+                    "Elapsed": 1763,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "J": {
+                    "Elapsed": 12511,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 69,
+            "TeamName": "Flusso Massimo",
+            "University": "HSE U",
+            "TotalResult": {
+                "Score": 4,
+                "Penalty": 14861
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 1298,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 2046,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "C": {
+                    "Elapsed": 3997,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                },
+                "E": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "H": {
+                    "Elapsed": 5120,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "J": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                },
+                "M": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 4
+                }
+            }
+        },
+        {
+            "Rank": 70,
+            "TeamName": "anything",
+            "University": "NRNU MEPhI",
+            "TotalResult": {
+                "Score": 4,
+                "Penalty": 27803
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 4565,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "B": {
+                    "Elapsed": 1945,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 5854,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "H": {
+                    "Elapsed": 7039,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "J": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                }
+            }
+        },
+        {
+            "Rank": 71,
+            "TeamName": "ConTesters",
+            "University": "Moscow SU",
+            "TotalResult": {
+                "Score": 4,
+                "Penalty": 30984
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 7711,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 1842,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 5966,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "E": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 8
+                },
+                "H": {
+                    "Elapsed": 10665,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "J": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 5
+                }
+            }
+        },
+        {
+            "Rank": 72,
+            "TeamName": "PADRO CHILL",
+            "University": "Moscow IPT",
+            "TotalResult": {
+                "Score": 4,
+                "Penalty": 36179
+            },
+            "TaskResults": {
+                "B": {
+                    "Elapsed": 1371,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 12696,
+                    "Score": 1,
+                    "Penalty": 7
+                },
+                "H": {
+                    "Elapsed": 2843,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "J": {
+                    "Elapsed": 9669,
+                    "Score": 1,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 73,
+            "TeamName": "Pravda zhizni",
+            "University": "HSE U",
+            "TotalResult": {
+                "Score": 4,
+                "Penalty": 37174
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 5
+                },
+                "B": {
+                    "Elapsed": 1694,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 13427,
+                    "Score": 1,
+                    "Penalty": 8
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 4
+                },
+                "H": {
+                    "Elapsed": 1480,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "J": {
+                    "Elapsed": 7373,
+                    "Score": 1,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 74,
+            "TeamName": "Pedagogical flagship",
+            "University": "Moscow Ped SU",
+            "TotalResult": {
+                "Score": 4,
+                "Penalty": 37887
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 4835,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "B": {
+                    "Elapsed": 668,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 4
+                },
+                "E": {
+                    "Elapsed": 17794,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "H": {
+                    "Elapsed": 7390,
+                    "Score": 1,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 75,
+            "TeamName": "sir Krivin Laces",
+            "University": "HSE U",
+            "TotalResult": {
+                "Score": 4,
+                "Penalty": 38754
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 6047,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "B": {
+                    "Elapsed": 1694,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 13
+                },
+                "H": {
+                    "Elapsed": 11680,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "J": {
+                    "Elapsed": 10933,
+                    "Score": 1,
+                    "Penalty": 3
+                }
+            }
+        },
+        {
+            "Rank": 76,
+            "TeamName": "CU_ETO_NE_HSE",
+            "University": "Central U",
+            "TotalResult": {
+                "Score": 4,
+                "Penalty": 39784
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 10605,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "B": {
+                    "Elapsed": 4995,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "C": {
+                    "Elapsed": 6230,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "H": {
+                    "Elapsed": 9554,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "J": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 5
+                }
+            }
+        },
+        {
+            "Rank": 77,
+            "TeamName": "GREKOVA, PRIVET OT DETEI MEPHI",
+            "University": "NRNU MEPhI",
+            "TotalResult": {
+                "Score": 4,
+                "Penalty": 39919
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 14652,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "B": {
+                    "Elapsed": 1777,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 5315,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "H": {
+                    "Elapsed": 10975,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "J": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                }
+            }
+        },
+        {
+            "Rank": 78,
+            "TeamName": "Grekova.sh",
+            "University": "NRNU MEPhI",
+            "TotalResult": {
+                "Score": 4,
+                "Penalty": 41258
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 6494,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 4452,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 8715,
+                    "Score": 1,
+                    "Penalty": 6
+                },
+                "E": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "H": {
+                    "Elapsed": 9597,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "J": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                }
+            }
+        },
+        {
+            "Rank": 79,
+            "TeamName": "MEGAMEGARULET",
+            "University": "Moscow SU",
+            "TotalResult": {
+                "Score": 4,
+                "Penalty": 42386
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 3917,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "B": {
+                    "Elapsed": 2046,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 14949,
+                    "Score": 1,
+                    "Penalty": 6
+                },
+                "H": {
+                    "Elapsed": 9474,
+                    "Score": 1,
+                    "Penalty": 3
+                }
+            }
+        },
+        {
+            "Rank": 80,
+            "TeamName": "NoName",
+            "University": "NUST MISIS",
+            "TotalResult": {
+                "Score": 4,
+                "Penalty": 45736
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 8474,
+                    "Score": 1,
+                    "Penalty": 5
+                },
+                "B": {
+                    "Elapsed": 10329,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "C": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 7
+                },
+                "H": {
+                    "Elapsed": 10667,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "J": {
+                    "Elapsed": 4266,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 81,
+            "TeamName": "meow",
+            "University": "BMSTU",
+            "TotalResult": {
+                "Score": 4,
+                "Penalty": 46929
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 3167,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 1530,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 14392,
+                    "Score": 1,
+                    "Penalty": 8
+                },
+                "H": {
+                    "Elapsed": 15840,
+                    "Score": 1,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 82,
+            "TeamName": "The Meanwhiles",
+            "University": "Moscow SU",
+            "TotalResult": {
+                "Score": 4,
+                "Penalty": 65861
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 9250,
+                    "Score": 1,
+                    "Penalty": 4
+                },
+                "B": {
+                    "Elapsed": 1403,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 15487,
+                    "Score": 1,
+                    "Penalty": 12
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "E": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 15
+                },
+                "H": {
+                    "Elapsed": 10921,
+                    "Score": 1,
+                    "Penalty": 8
+                }
+            }
+        },
+        {
+            "Rank": 83,
+            "TeamName": "Stay Hard",
+            "University": "Central U",
+            "TotalResult": {
+                "Score": 4,
+                "Penalty": 74178
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 7091,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "B": {
+                    "Elapsed": 3482,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "C": {
+                    "Elapsed": 15354,
+                    "Score": 1,
+                    "Penalty": 22
+                },
+                "H": {
+                    "Elapsed": 14651,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "J": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 5
+                }
+            }
+        },
+        {
+            "Rank": 84,
+            "TeamName": "std::nuclear",
+            "University": "NRNU MEPhI",
+            "TotalResult": {
+                "Score": 3,
+                "Penalty": 19483
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 4651,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 2107,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 10325,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 6
+                }
+            }
+        },
+        {
+            "Rank": 85,
+            "TeamName": "MAI #9",
+            "University": "Moscow AI",
+            "TotalResult": {
+                "Score": 3,
+                "Penalty": 19931
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 8457,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 2584,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 6490,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "J": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "M": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                }
+            }
+        },
+        {
+            "Rank": 86,
+            "TeamName": "Low Acceptance Rate Perfomance",
+            "University": "Moscow TU of CI",
+            "TotalResult": {
+                "Score": 3,
+                "Penalty": 22037
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 5
+                },
+                "B": {
+                    "Elapsed": 1338,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 8549,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "E": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "H": {
+                    "Elapsed": 6150,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "J": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 87,
+            "TeamName": "This name already exists",
+            "University": "RTU MIREA",
+            "TotalResult": {
+                "Score": 3,
+                "Penalty": 28107
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 11174,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "B": {
+                    "Elapsed": 2721,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 7
+                },
+                "H": {
+                    "Elapsed": 10612,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "J": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 88,
+            "TeamName": "SS Team",
+            "University": "BMSTU",
+            "TotalResult": {
+                "Score": 3,
+                "Penalty": 37869
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 15889,
+                    "Score": 1,
+                    "Penalty": 11
+                },
+                "B": {
+                    "Elapsed": 1992,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 4388,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "E": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 5
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 11
+                },
+                "J": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 89,
+            "TeamName": "HFT Senioritas",
+            "University": "NRNU MEPhI",
+            "TotalResult": {
+                "Score": 3,
+                "Penalty": 45113
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 14907,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "B": {
+                    "Elapsed": 1548,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 14258,
+                    "Score": 1,
+                    "Penalty": 9
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 11
+                }
+            }
+        },
+        {
+            "Rank": 90,
+            "TeamName": "MAI #3",
+            "University": "Moscow AI",
+            "TotalResult": {
+                "Score": 3,
+                "Penalty": 45530
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 10544,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "B": {
+                    "Elapsed": 6750,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "C": {
+                    "Elapsed": 11436,
+                    "Score": 1,
+                    "Penalty": 8
+                },
+                "E": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 5
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 8
+                }
+            }
+        },
+        {
+            "Rank": 91,
+            "TeamName": "Irina403",
+            "University": "Moscow TU of CI",
+            "TotalResult": {
+                "Score": 3,
+                "Penalty": 59735
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 16475,
+                    "Score": 1,
+                    "Penalty": 10
+                },
+                "B": {
+                    "Elapsed": 3310,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 11
+                },
+                "H": {
+                    "Elapsed": 17150,
+                    "Score": 1,
+                    "Penalty": 9
+                }
+            }
+        },
+        {
+            "Rank": 92,
+            "TeamName": "Vtorokursnitsy",
+            "University": "PFUR",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 11815
+            },
+            "TaskResults": {
+                "B": {
+                    "Elapsed": 4597,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "C": {
+                    "Elapsed": 3618,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "K": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                }
+            }
+        },
+        {
+            "Rank": 93,
+            "TeamName": "Raki",
+            "University": "NUST MISIS",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 22310
+            },
+            "TaskResults": {
+                "B": {
+                    "Elapsed": 3334,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 12976,
+                    "Score": 1,
+                    "Penalty": 5
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 94,
+            "TeamName": "SpinHub",
+            "University": "NRU of Electronic Tech",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 23109
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 16494,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "B": {
+                    "Elapsed": 4215,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "C": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 11
+                }
+            }
+        },
+        {
+            "Rank": 95,
+            "TeamName": "Euler, Eratosthenes and Dijkstra",
+            "University": "Leonov Moscow Reg UT",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 23789
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 13046,
+                    "Score": 1,
+                    "Penalty": 6
+                },
+                "B": {
+                    "Elapsed": 2343,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 8
+                }
+            }
+        },
+        {
+            "Rank": 96,
+            "TeamName": "veni vidi vivii",
+            "University": "Moscow Pow Eng I",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 26183
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "B": {
+                    "Elapsed": 2218,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 13165,
+                    "Score": 1,
+                    "Penalty": 8
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 5
+                },
+                "E": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "F": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "G": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "I": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "J": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "K": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "L": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "M": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 97,
+            "TeamName": "MISIS: banochki_mamaya",
+            "University": "NUST MISIS",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 29697
+            },
+            "TaskResults": {
+                "B": {
+                    "Elapsed": 6077,
+                    "Score": 1,
+                    "Penalty": 8
+                },
+                "C": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 4
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "J": {
+                    "Elapsed": 14020,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 98,
+            "TeamName": "telektaklta",
+            "University": "Moscow SU",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 30161
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 13279,
+                    "Score": 1,
+                    "Penalty": 12
+                },
+                "B": {
+                    "Elapsed": 1282,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 17
+                },
+                "J": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                },
+                "M": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 99,
+            "TeamName": "MAI #6",
+            "University": "Moscow AI",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 33096
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 17649,
+                    "Score": 1,
+                    "Penalty": 11
+                },
+                "B": {
+                    "Elapsed": 2247,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                }
+            }
+        },
+        {
+            "Rank": 100,
+            "TeamName": "Rejected",
+            "University": "NUST MISIS",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 34051
+            },
+            "TaskResults": {
+                "B": {
+                    "Elapsed": 2476,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 10
+                },
+                "H": {
+                    "Elapsed": 12375,
+                    "Score": 1,
+                    "Penalty": 15
+                }
+            }
+        },
+        {
+            "Rank": 101,
+            "TeamName": "MAI #5",
+            "University": "Moscow AI",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 35742
+            },
+            "TaskResults": {
+                "B": {
+                    "Elapsed": 1371,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "C": {
+                    "Elapsed": 17571,
+                    "Score": 1,
+                    "Penalty": 12
+                }
+            }
+        },
+        {
+            "Rank": 102,
+            "TeamName": "MISIS-25-16",
+            "University": "NUST MISIS",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 40248
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 17234,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "B": {
+                    "Elapsed": 9814,
+                    "Score": 1,
+                    "Penalty": 8
+                },
+                "C": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 7
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "M": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 103,
+            "TeamName": "Three Men in a Boat?",
+            "University": "RTU MIREA",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 41304
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 5
+                },
+                "B": {
+                    "Elapsed": 11989,
+                    "Score": 1,
+                    "Penalty": 16
+                },
+                "C": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 10
+                },
+                "H": {
+                    "Elapsed": 10115,
+                    "Score": 1,
+                    "Penalty": 0
+                }
+            }
+        },
+        {
+            "Rank": 104,
+            "TeamName": "KISAD_TEAM",
+            "University": "NUST MISIS",
+            "TotalResult": {
+                "Score": 2,
+                "Penalty": 43433
+            },
+            "TaskResults": {
+                "B": {
+                    "Elapsed": 13716,
+                    "Score": 1,
+                    "Penalty": 5
+                },
+                "C": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 31
+                },
+                "H": {
+                    "Elapsed": 17717,
+                    "Score": 1,
+                    "Penalty": 5
+                },
+                "M": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                }
+            }
+        },
+        {
+            "Rank": 105,
+            "TeamName": "MAI #4",
+            "University": "Moscow AI",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 2013
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 5
+                },
+                "B": {
+                    "Elapsed": 2013,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                }
+            }
+        },
+        {
+            "Rank": 106,
+            "TeamName": "LDA_FMIREA",
+            "University": "RTU MIREA",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 4126
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "B": {
+                    "Elapsed": 4126,
+                    "Score": 1,
+                    "Penalty": 0
+                },
+                "C": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 15
+                },
+                "M": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 9
+                }
+            }
+        },
+        {
+            "Rank": 107,
+            "TeamName": "misis qwerty123",
+            "University": "NUST MISIS",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 4930
+            },
+            "TaskResults": {
+                "B": {
+                    "Elapsed": 3730,
+                    "Score": 1,
+                    "Penalty": 1
+                },
+                "C": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "J": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 7
+                }
+            }
+        },
+        {
+            "Rank": 108,
+            "TeamName": "ThreeComrades",
+            "University": "BMSTU",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 5705
+            },
+            "TaskResults": {
+                "B": {
+                    "Elapsed": 2105,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "C": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 17
+                }
+            }
+        },
+        {
+            "Rank": 109,
+            "TeamName": "KAM ON",
+            "University": "Moscow Ped SU",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 6127
+            },
+            "TaskResults": {
+                "B": {
+                    "Elapsed": 2527,
+                    "Score": 1,
+                    "Penalty": 3
+                }
+            }
+        },
+        {
+            "Rank": 110,
+            "TeamName": "Seirin",
+            "University": "Moscow SU of Tech STANKIN",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 6260
+            },
+            "TaskResults": {
+                "B": {
+                    "Elapsed": 3860,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "C": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 6
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 5
+                }
+            }
+        },
+        {
+            "Rank": 111,
+            "TeamName": "LCA",
+            "University": "RTU MIREA",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 6469
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "B": {
+                    "Elapsed": 4069,
+                    "Score": 1,
+                    "Penalty": 2
+                },
+                "C": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 17
+                }
+            }
+        },
+        {
+            "Rank": 112,
+            "TeamName": "Krendeli",
+            "University": "NRU of Electronic Tech",
+            "TotalResult": {
+                "Score": 1,
+                "Penalty": 20509
+            },
+            "TaskResults": {
+                "B": {
+                    "Elapsed": 16909,
+                    "Score": 1,
+                    "Penalty": 3
+                },
+                "C": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 6
+                },
+                "D": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 2
+                },
+                "M": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 12
+                }
+            }
+        },
+        {
+            "Rank": 113,
+            "TeamName": "UstaliPobezhdat",
+            "University": "NUST MISIS",
+            "TotalResult": {
+                "Score": 0,
+                "Penalty": 0
+            },
+            "TaskResults": {
+                "B": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 19
+                }
+            }
+        },
+        {
+            "Rank": 113,
+            "TeamName": "MAI #34",
+            "University": "Moscow AI",
+            "TotalResult": {
+                "Score": 0,
+                "Penalty": 0
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 16
+                },
+                "B": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 12
+                },
+                "C": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 10
+                }
+            }
+        },
+        {
+            "Rank": 113,
+            "TeamName": "Black Dolphin",
+            "University": "St Tikhon's Orthodox UH",
+            "TotalResult": {
+                "Score": 0,
+                "Penalty": 0
+            },
+            "TaskResults": {
+                "B": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 13
+                },
+                "C": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 10
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 113,
+            "TeamName": "HLogDecomposition",
+            "University": "NRNU MEPhI",
+            "TotalResult": {
+                "Score": 0,
+                "Penalty": 0
+            },
+            "TaskResults": {
+                "A": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                },
+                "B": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 13
+                },
+                "C": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 5
+                },
+                "H": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                },
+                "J": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 3
+                }
+            }
+        },
+        {
+            "Rank": 113,
+            "TeamName": "Hvoya",
+            "University": "Obninsk NPEI of NRNU MEPhI",
+            "TotalResult": {
+                "Score": 0,
+                "Penalty": 0
+            },
+            "TaskResults": {
+                "B": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 26
+                }
+            }
+        },
+        {
+            "Rank": 113,
+            "TeamName": "MAI #47",
+            "University": "Moscow AI",
+            "TotalResult": {
+                "Score": 0,
+                "Penalty": 0
+            },
+            "TaskResults": {
+                "B": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 7
+                },
+                "C": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 1
+                }
+            }
+        },
+        {
+            "Rank": 113,
+            "TeamName": "Automation",
+            "University": "Gubkin RSU of Oil and Gas",
+            "TotalResult": {
+                "Score": 0,
+                "Penalty": 0
+            },
+            "TaskResults": {
+                "B": {
+                    "Elapsed": 0,
+                    "Score": 0,
+                    "Penalty": 7
+                }
+            }
+        }
+    ]
+}

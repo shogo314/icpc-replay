@@ -1,3 +1,5 @@
+import standings_2026_moscow from "../public/json/standings_2026_moscow.json";
+import standings_2026_seerc from "../public/json/standings_2026_seerc.json";
 import standings_2026_nef from "../public/json/standings_2026_nef.json";
 import standings_2026_yunlin from "../public/json/standings_2026_yunlin.json";
 import standings_2026_shanghai from "../public/json/standings_2026_shanghai.json";
@@ -67,6 +69,7 @@ type Contest = {
     region: string;
     heldOn?: string;
     tieBreakOnLastSolve?: boolean;
+    penaltyResolution?: number; // 合計ペナルティの比較単位（ContestData.UnitTime 単位）
 };
 
 // シーズンは予選からWorld Finalsまでの大会系列を表し、開催年とは分けて管理する。
@@ -76,6 +79,7 @@ export const contest_data: Contest[] = [
     { id: "2026_danang", name: "ICPC 2026 Asia Danang Regional", season: "2026–2027", region: "asia-pacific", heldOn: "2026-12-11", tieBreakOnLastSolve: true },
     { id: "2026_yokohama", name: "ICPC 2026 Asia Yokohama Regional", season: "2026–2027", region: "asia-pacific", heldOn: "2026-12-06", tieBreakOnLastSolve: true },
     { id: "2026_jakarta", name: "ICPC 2026 Asia Jakarta Regional", season: "2026–2027", region: "asia-pacific", heldOn: "2026-11-29", tieBreakOnLastSolve: true },
+    { id: "2026_seerc", name: "ICPC 2026 Southeastern Europe Regional Contest (SEERC)", season: "2026–2027", region: "europe", heldOn: "2026-12-13", tieBreakOnLastSolve: true },
     { id: "2026_nwerc", name: "ICPC 2026 Northwestern Europe Regional Contest (NWERC)", season: "2026–2027", region: "europe", heldOn: "2026-11-29", tieBreakOnLastSolve: true },
     { id: "2026_nef", name: "ICPC 2026 Northern Eurasia Finals", season: "2026–2027", region: "northern-eurasia", heldOn: "2026-12-13" },
     { id: "2026_ural", name: "ICPC 2026 Ural Regional", season: "2026–2027", region: "northern-eurasia", heldOn: "2026-11-14", tieBreakOnLastSolve: true },
@@ -83,6 +87,7 @@ export const contest_data: Contest[] = [
     { id: "2026_kazakhstan", name: "ICPC 2026 Kazakhstan Regional", season: "2026–2027", region: "northern-eurasia", heldOn: "2026-11-14", tieBreakOnLastSolve: true },
     { id: "2026_belarus", name: "ICPC 2026 Belarus Regional", season: "2026–2027", region: "northern-eurasia", heldOn: "2026-11-15", tieBreakOnLastSolve: true },
     { id: "2026_southern_volga_russia", name: "ICPC 2026 Southern and Volga Russia Regional", season: "2026–2027", region: "northern-eurasia", heldOn: "2026-11-10", tieBreakOnLastSolve: true },
+    { id: "2026_moscow", name: "ICPC 2026 Moscow Regional Contest", season: "2026–2027", region: "northern-eurasia", heldOn: "2026-11-07", penaltyResolution: 60 },
     { id: "2026_rocky_mountain_d1", name: "ICPC 2026 North America Rocky Mountain Regional (D1)", season: "2026–2027", region: "north-america", heldOn: "2026-10-31", tieBreakOnLastSolve: true },
     { id: "2026_mid_central_d1", name: "ICPC 2026 North America Mid-Central Regional (D1)", season: "2026–2027", region: "north-america", heldOn: "2026-10-31", tieBreakOnLastSolve: true },
     { id: "2026_mid_atlantic_d1", name: "ICPC 2026 North America Mid-Atlantic Regional (D1)", season: "2026–2027", region: "north-america", heldOn: "2026-11-07", tieBreakOnLastSolve: true },
@@ -144,6 +149,8 @@ export const contestGroups = [...regions, { slug: "world-finals", name: "World F
     .filter(({ contests }) => contests.length > 0);
 
 export const json_data = {
+    "2026_moscow": standings_2026_moscow,
+    "2026_seerc": standings_2026_seerc,
     "2026_yunlin": standings_2026_yunlin,
     "2026_danang": standings_2026_danang,
     "2026_yokohama": standings_2026_yokohama,

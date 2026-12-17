@@ -49,6 +49,16 @@ export const regionalSchedules: Record<string, RegionalSchedule> = {
       { name: "香港 Regional", start: "2027-01-09", end: "2027-01-10" },
     ],
   },
+  "asia-pacific": {
+    events: [
+      {
+        name: "ICPC Asia Pacific Championship（東京）",
+        start: "2027-03-03",
+        end: "2027-03-06",
+        url: "https://cence.comp.nus.edu.sg/events.html",
+      },
+    ],
+  },
   "asia-west": {
     events: [
       {
